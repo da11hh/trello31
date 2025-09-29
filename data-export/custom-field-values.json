@@ -1,0 +1,82 @@
+[
+  {
+    "id": "786c914c-76e4-4e3c-ac1a-94f50ec2a8b3",
+    "cardId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "fieldId": "4e15ef09-1ccf-4339-9f2b-f34d423eea27",
+    "value": "Alta",
+    "createdAt": "2025-09-29T02:58:27.338Z",
+    "updatedAt": "2025-09-29T02:58:27.338Z"
+  },
+  {
+    "id": "1309907e-e466-4f1d-8e1c-63e3b9e0d81f",
+    "cardId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "fieldId": "f957d847-bad2-45e4-9d7e-ec2baea3c86e",
+    "value": "40",
+    "createdAt": "2025-09-29T02:58:27.342Z",
+    "updatedAt": "2025-09-29T02:58:27.342Z"
+  },
+  {
+    "id": "1ceb35b3-38e7-42a4-b9da-cba3f9f758bf",
+    "cardId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "fieldId": "ba20990b-6889-4242-940a-d6193ac4ce39",
+    "value": "true",
+    "createdAt": "2025-09-29T02:58:27.344Z",
+    "updatedAt": "2025-09-29T02:58:27.344Z"
+  },
+  {
+    "id": "6c54ff74-fddb-4b73-ac8e-9302c28538a6",
+    "cardId": "1e77837b-dff7-456c-bb04-2ac30a6acfca",
+    "fieldId": "4e15ef09-1ccf-4339-9f2b-f34d423eea27",
+    "value": "Alta",
+    "createdAt": "2025-09-29T02:58:27.347Z",
+    "updatedAt": "2025-09-29T02:58:27.347Z"
+  },
+  {
+    "id": "e123e2d3-80db-401c-871f-5a1bb504d30c",
+    "cardId": "1e77837b-dff7-456c-bb04-2ac30a6acfca",
+    "fieldId": "f957d847-bad2-45e4-9d7e-ec2baea3c86e",
+    "value": "8",
+    "createdAt": "2025-09-29T02:58:27.350Z",
+    "updatedAt": "2025-09-29T02:58:27.350Z"
+  },
+  {
+    "id": "2dd25405-0b12-4037-bcdd-f320e99acb09",
+    "cardId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "fieldId": "4e15ef09-1ccf-4339-9f2b-f34d423eea27",
+    "value": "Média",
+    "createdAt": "2025-09-29T02:58:27.353Z",
+    "updatedAt": "2025-09-29T02:58:27.353Z"
+  },
+  {
+    "id": "5c8ddba4-7e92-4536-abd7-f16116773c3d",
+    "cardId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "fieldId": "409ed00e-26c1-47aa-9292-d80184c6853b",
+    "value": "Implementar usando biblioteca @hello-pangea/dnd",
+    "createdAt": "2025-09-29T02:58:27.355Z",
+    "updatedAt": "2025-09-29T02:58:27.355Z"
+  },
+  {
+    "id": "0a9b2dad-6c60-4f10-9214-e50b10375f33",
+    "cardId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "fieldId": "31544305-523e-40bc-bb33-1e2f9be9ec9e",
+    "value": "Valor de teste",
+    "createdAt": "2025-09-29T03:00:03.626Z",
+    "updatedAt": "2025-09-29T03:00:03.626Z"
+  },
+  {
+    "id": "892cdee4-4838-4fee-9273-dd170a984ced",
+    "cardId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "fieldId": "001aad1c-154a-404c-87ae-dc50c1f8a75e",
+    "value": "Valor de teste",
+    "createdAt": "2025-09-29T03:00:35.689Z",
+    "updatedAt": "2025-09-29T03:00:35.689Z"
+  },
+  {
+    "id": "7f2d0d5e-db7b-431a-a615-9c1c5d1e386d",
+    "cardId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "fieldId": "57c7c36e-b911-4a2f-94c9-1d8c05fe49cc",
+    "value": "Valor de teste",
+    "createdAt": "2025-09-29T03:01:39.647Z",
+    "updatedAt": "2025-09-29T03:01:39.647Z"
+  }
+]

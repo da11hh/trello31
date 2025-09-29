@@ -1,0 +1,58 @@
+[
+  {
+    "id": "80820df6-a3bb-4f30-8e51-da16463b908d",
+    "cardId": "ee8d0c3c-9676-40d1-ade6-ecc916b11409",
+    "title": "Lista de Verificação",
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:09.686Z",
+    "updatedAt": "2025-09-29T02:58:09.686Z"
+  },
+  {
+    "id": "494c7b23-d73a-41e6-a4ad-9179b8ba8813",
+    "cardId": "e3a568b2-a0a2-4b2a-a908-d15e16a70473",
+    "title": "Debug Steps",
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:09.709Z",
+    "updatedAt": "2025-09-29T02:58:09.709Z"
+  },
+  {
+    "id": "26a3f727-7258-4718-9680-0680b05bc52c",
+    "cardId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "title": "Lista de Verificação",
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:27.289Z",
+    "updatedAt": "2025-09-29T02:58:27.289Z"
+  },
+  {
+    "id": "bfe29035-e752-4d93-8b86-364c768c19d8",
+    "cardId": "1e77837b-dff7-456c-bb04-2ac30a6acfca",
+    "title": "Debug Steps",
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:27.308Z",
+    "updatedAt": "2025-09-29T02:58:27.308Z"
+  },
+  {
+    "id": "79a2344a-5485-42e4-94ba-0b8b583472ac",
+    "cardId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "title": "Lista de Tarefas de Teste",
+    "position": 1,
+    "createdAt": "2025-09-29T03:00:03.400Z",
+    "updatedAt": "2025-09-29T03:00:03.400Z"
+  },
+  {
+    "id": "a8d5fa74-43bb-418c-aa89-eb8030637d41",
+    "cardId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "title": "Lista de Tarefas de Teste",
+    "position": 0,
+    "createdAt": "2025-09-29T03:00:35.507Z",
+    "updatedAt": "2025-09-29T03:00:35.507Z"
+  },
+  {
+    "id": "b2bdf7b5-0ea2-42be-90cd-64c2c151d6f8",
+    "cardId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "title": "Lista de Tarefas de Teste",
+    "position": 0,
+    "createdAt": "2025-09-29T03:01:38.946Z",
+    "updatedAt": "2025-09-29T03:01:38.946Z"
+  }
+]

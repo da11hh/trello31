@@ -1,0 +1,109 @@
+{
+  "name": "Quiz - Automate Testing and Collect Responses via Telegram in Postgres",
+  "nodes": [
+    {
+      "parameters": {
+        "updates": [
+          "message",
+          "callback_query"
+        ]
+      },
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1,
+      "position": [
+        220,
+        640
+      ],
+      "webhookId": "telegram-quiz-webhook"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.message.text }}",
+              "value2": "/start"
+            }
+          ]
+        }
+      },
+      "name": "Is Start?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        520,
+        640
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "sendMessage",
+        "chatId": "={{ $json.message.chat.id }}",
+        "text": "Welcome to the Quiz Bot! 🎯\n\nLet's get started! Please enter your name:",
+        "additionalFields": {
+          "replyMarkup": "none"
+        }
+      },
+      "name": "Welcome Message",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1,
+      "position": [
+        720,
+        520
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "INSERT INTO quiz_participants (telegram_id, telegram_username, full_name, chat_id, started_at)\nVALUES ($1,$2,$3,$4,NOW())\nON CONFLICT (telegram_id) DO UPDATE SET last_attempt_at=NOW(), telegram_username=EXCLUDED.telegram_username\nRETURNING *;",
+        "additionalFields": {
+          "queryParams": "={{ $json.message.from.id }}, {{ $json.message.from.username || 'unknown' }}, {{ $json.message.text }}, {{ $json.message.chat.id }}"
+        }
+      },
+      "name": "Save Participant",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2,
+      "position": [
+        920,
+        520
+      ]
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "Is Start?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is Start?": {
+      "main": [
+        [
+          {
+            "node": "Welcome Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Welcome Message": {
+      "main": [
+        [
+          {
+            "node": "Save Participant",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

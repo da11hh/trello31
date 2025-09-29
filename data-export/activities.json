@@ -1,0 +1,797 @@
+[
+  {
+    "id": "292b86d5-ab26-4c3a-aee4-06cf75e8c333",
+    "type": "board.created",
+    "description": "{\"boardTitle\":\"Desenvolvimento de Software\"}",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "boardTitle": "Desenvolvimento de Software"
+    },
+    "createdAt": "2025-09-29T02:58:27.357Z"
+  },
+  {
+    "id": "156dd31a-77b8-414e-a37b-c8fe1bd33325",
+    "type": "card.created",
+    "description": "{\"cardTitle\":\"Implementar autenticação de usuários\"}",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "cardTitle": "Implementar autenticação de usuários"
+    },
+    "createdAt": "2025-09-29T02:58:27.362Z"
+  },
+  {
+    "id": "dde9082d-faff-4573-b8d1-bf037853b6aa",
+    "type": "label.created",
+    "description": "{\"labelName\":\"Bug\",\"labelColor\":\"red\"}",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "labelName": "Bug",
+      "labelColor": "red"
+    },
+    "createdAt": "2025-09-29T02:58:27.367Z"
+  },
+  {
+    "id": "d25fa1e7-2cc9-4b17-91ba-6a66203348d1",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "title": "Teste - Título Atualizado",
+        "updatedAt": "2025-09-29T03:00:03.231Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:03.328Z"
+  },
+  {
+    "id": "0f7cd31e-24c6-428f-aa3e-52e3f596488a",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "updatedAt": "2025-09-29T03:00:03.338Z",
+        "description": "Esta é uma descrição de teste para verificar a funcionalidade"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:03.344Z"
+  },
+  {
+    "id": "48132d0d-7e21-45d2-b6fb-fae1a9ceb0e1",
+    "type": "removeMemberFromCard",
+    "description": "Removed Development User from card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "memberName": "Development User",
+      "removedUserId": "550e8400-e29b-41d4-a716-446655440000"
+    },
+    "createdAt": "2025-09-29T03:00:03.389Z"
+  },
+  {
+    "id": "7c3e2a1d-2b14-4334-b911-0ca1124d173a",
+    "type": "commentCard",
+    "description": "Added comment to card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "isReply": false,
+      "commentId": "7da1b2a4-b11e-4a98-bf17-db2359f5181a"
+    },
+    "createdAt": "2025-09-29T03:00:03.548Z"
+  },
+  {
+    "id": "659a204c-2a1a-4c3f-bb31-a40729e22471",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo de Teste",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "text",
+      "customFieldId": "31544305-523e-40bc-bb33-1e2f9be9ec9e"
+    },
+    "createdAt": "2025-09-29T03:00:03.567Z"
+  },
+  {
+    "id": "779ee7db-16ad-4e89-b90c-f38c2d736f13",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Número",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "number",
+      "customFieldId": "41e69154-658d-4228-a9ab-9ed99416533c"
+    },
+    "createdAt": "2025-09-29T03:00:03.582Z"
+  },
+  {
+    "id": "9bca0e20-823d-4f9e-8873-00584856450f",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Data",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "date",
+      "customFieldId": "ce280a6c-3e3b-49ea-a220-d94f249d665e"
+    },
+    "createdAt": "2025-09-29T03:00:03.596Z"
+  },
+  {
+    "id": "9daa3768-e8d2-455b-bdf3-91eee44aaadb",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Checkbox",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "checkbox",
+      "customFieldId": "a8cb68f6-72b0-40f7-9ddc-97db9d1fcc85"
+    },
+    "createdAt": "2025-09-29T03:00:03.607Z"
+  },
+  {
+    "id": "176d0a8f-a0b0-405a-9388-d3eabebb3516",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Dropdown",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "dropdown",
+      "customFieldId": "49bd64dd-a1e8-4dbb-a63f-09a5e7a7a33c"
+    },
+    "createdAt": "2025-09-29T03:00:03.615Z"
+  },
+  {
+    "id": "9aaf0e00-4662-42b6-a09a-26b3d67005f2",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": "2025-09-30T03:00:03.632Z",
+        "updatedAt": "2025-09-29T03:00:03.634Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:03.640Z"
+  },
+  {
+    "id": "36fecc9e-6479-41cf-a449-495d87d2a10c",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": "2025-10-06T03:00:03.643Z",
+        "updatedAt": "2025-09-29T03:00:03.644Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:03.652Z"
+  },
+  {
+    "id": "2be25f6a-552e-4bc0-a268-1b2d892a6ceb",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": null,
+        "updatedAt": "2025-09-29T03:00:03.658Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:03.662Z"
+  },
+  {
+    "id": "d14545ee-da00-42f1-b633-f244a96d0e22",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "location": "São Paulo, Brasil",
+        "updatedAt": "2025-09-29T03:00:03.667Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:03.674Z"
+  },
+  {
+    "id": "b501c991-cefe-46b3-a7d2-0396643f8f0a",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "updatedAt": "2025-09-29T03:00:03.680Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:03.685Z"
+  },
+  {
+    "id": "2e338db1-0e28-4ae5-84e1-7d52b885cbdd",
+    "type": "moveCard",
+    "description": "Moved card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "newListId": "d94da474-80b9-4ea0-80fe-4642e3eea965",
+      "newPosition": 0
+    },
+    "createdAt": "2025-09-29T03:00:03.713Z"
+  },
+  {
+    "id": "19cca4b8-9d95-4766-8218-4017b33f0213",
+    "type": "moveCard",
+    "description": "Moved card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "newListId": "f0a198ee-65e1-475a-93eb-cdb6d5c76ab2",
+      "newPosition": 0
+    },
+    "createdAt": "2025-09-29T03:00:03.737Z"
+  },
+  {
+    "id": "66454bd8-47d0-43fa-a734-95dafc69c2a0",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "title": "Teste - Título Atualizado",
+        "updatedAt": "2025-09-29T03:00:34.938Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:35.393Z"
+  },
+  {
+    "id": "c9db8180-6cd0-44fc-a7fb-31d22ab5831a",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "updatedAt": "2025-09-29T03:00:35.399Z",
+        "description": "Esta é uma descrição de teste para verificar a funcionalidade"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:35.404Z"
+  },
+  {
+    "id": "518eff19-a95d-43e4-93e0-bcf40142135b",
+    "type": "addMemberToCard",
+    "description": "Added Development User to card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "memberName": "Development User",
+      "addedUserId": "550e8400-e29b-41d4-a716-446655440000"
+    },
+    "createdAt": "2025-09-29T03:00:35.465Z"
+  },
+  {
+    "id": "0a75893d-57b4-4ae5-a19e-123b84242c13",
+    "type": "removeMemberFromCard",
+    "description": "Removed Development User from card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "memberName": "Development User",
+      "removedUserId": "550e8400-e29b-41d4-a716-446655440000"
+    },
+    "createdAt": "2025-09-29T03:00:35.498Z"
+  },
+  {
+    "id": "24c2ce3b-2f9d-4a4c-be0f-a24be322ae51",
+    "type": "commentCard",
+    "description": "Added comment to card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "isReply": false,
+      "commentId": "bbb70612-5968-4e6a-85e9-df8118fa2027"
+    },
+    "createdAt": "2025-09-29T03:00:35.619Z"
+  },
+  {
+    "id": "df22d55f-8d30-426f-be3c-70c2ee70f373",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo de Teste",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "text",
+      "customFieldId": "001aad1c-154a-404c-87ae-dc50c1f8a75e"
+    },
+    "createdAt": "2025-09-29T03:00:35.635Z"
+  },
+  {
+    "id": "21470884-4b59-4b85-829b-a19a1c59ce39",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Número",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "number",
+      "customFieldId": "b523f24b-d66c-4042-bc3e-aeb39e1003fb"
+    },
+    "createdAt": "2025-09-29T03:00:35.645Z"
+  },
+  {
+    "id": "bbba0719-ec35-4e74-8252-4c286512ec9a",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Data",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "date",
+      "customFieldId": "dd733f9d-f0b8-4f25-ab58-79a93aa2692b"
+    },
+    "createdAt": "2025-09-29T03:00:35.655Z"
+  },
+  {
+    "id": "f41333fd-17e8-484f-81cd-39b4861ba7bb",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Checkbox",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "checkbox",
+      "customFieldId": "ba415700-5f47-4964-bd22-a53ef51e932c"
+    },
+    "createdAt": "2025-09-29T03:00:35.664Z"
+  },
+  {
+    "id": "ab730ab4-dbb0-4df5-a8f9-c39d33cae521",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Dropdown",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "dropdown",
+      "customFieldId": "2c5a848a-ea1a-4cc9-9d99-629581e98132"
+    },
+    "createdAt": "2025-09-29T03:00:35.682Z"
+  },
+  {
+    "id": "aa301af4-4484-45cb-b16c-da0728bc7271",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": "2025-09-30T03:00:35.695Z",
+        "updatedAt": "2025-09-29T03:00:35.697Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:35.706Z"
+  },
+  {
+    "id": "eb7d6a1d-062f-45a3-b350-b65ddc53ae23",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": "2025-10-06T03:00:35.711Z",
+        "updatedAt": "2025-09-29T03:00:35.712Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:35.718Z"
+  },
+  {
+    "id": "7d0335a7-3da3-49aa-a40b-18629adeb1eb",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": null,
+        "updatedAt": "2025-09-29T03:00:35.723Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:35.731Z"
+  },
+  {
+    "id": "e371d9a2-c36c-46a3-9340-4d4d14add8cc",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "location": "São Paulo, Brasil",
+        "updatedAt": "2025-09-29T03:00:35.738Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:35.743Z"
+  },
+  {
+    "id": "9ff79095-8517-4fda-94f2-d4ea4d6b2f10",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "updatedAt": "2025-09-29T03:00:35.752Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:00:35.759Z"
+  },
+  {
+    "id": "dc68aaa6-e26a-4c3c-8a53-f6dd753ee887",
+    "type": "moveCard",
+    "description": "Moved card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "newListId": "b0489923-8056-48d1-a004-2c9ea64bff92",
+      "newPosition": 0
+    },
+    "createdAt": "2025-09-29T03:00:35.791Z"
+  },
+  {
+    "id": "5376c67e-0fe2-4050-a63f-9f40141e1305",
+    "type": "moveCard",
+    "description": "Moved card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "newListId": "f0a198ee-65e1-475a-93eb-cdb6d5c76ab2",
+      "newPosition": 0
+    },
+    "createdAt": "2025-09-29T03:00:35.803Z"
+  },
+  {
+    "id": "7146bd95-d5fd-4cd0-b691-d0257d127d48",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "title": "Teste - Título Atualizado",
+        "updatedAt": "2025-09-29T03:01:38.679Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:01:38.783Z"
+  },
+  {
+    "id": "78f8bbc6-3a36-43fd-b16d-42a7f56a7c37",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "updatedAt": "2025-09-29T03:01:38.814Z",
+        "description": "Esta é uma descrição de teste para verificar a funcionalidade"
+      }
+    },
+    "createdAt": "2025-09-29T03:01:38.824Z"
+  },
+  {
+    "id": "723861f7-f62e-4e07-838b-66348e187fde",
+    "type": "addMemberToCard",
+    "description": "Added Development User to card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "memberName": "Development User",
+      "addedUserId": "550e8400-e29b-41d4-a716-446655440000"
+    },
+    "createdAt": "2025-09-29T03:01:38.909Z"
+  },
+  {
+    "id": "dc4cf1e8-cab6-4126-8acc-28ea49feb387",
+    "type": "removeMemberFromCard",
+    "description": "Removed Development User from card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "memberName": "Development User",
+      "removedUserId": "550e8400-e29b-41d4-a716-446655440000"
+    },
+    "createdAt": "2025-09-29T03:01:38.931Z"
+  },
+  {
+    "id": "89669176-6480-43c7-8b60-0b7590f59504",
+    "type": "commentCard",
+    "description": "Added comment to card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "isReply": false,
+      "commentId": "da93b57f-ae44-4041-a094-6d26865ad04a"
+    },
+    "createdAt": "2025-09-29T03:01:39.405Z"
+  },
+  {
+    "id": "00d9620f-f84e-4e8e-a34d-c9c313f5771c",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo de Teste",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "text",
+      "customFieldId": "57c7c36e-b911-4a2f-94c9-1d8c05fe49cc"
+    },
+    "createdAt": "2025-09-29T03:01:39.470Z"
+  },
+  {
+    "id": "f6682c97-b9ab-448a-a287-071170335d1f",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Número",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "number",
+      "customFieldId": "f5978e09-80f8-423f-a3f4-3e11719ce548"
+    },
+    "createdAt": "2025-09-29T03:01:39.502Z"
+  },
+  {
+    "id": "8128eff3-6685-4f67-bdbc-9f61486c0002",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Data",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "date",
+      "customFieldId": "ffb9157d-989f-4a8e-aa85-e8c8ffcbab2e"
+    },
+    "createdAt": "2025-09-29T03:01:39.560Z"
+  },
+  {
+    "id": "a0b16a24-25c9-4922-aafd-7cd446befb73",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Checkbox",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "checkbox",
+      "customFieldId": "7cd6e4da-3329-44ae-9052-35feab6fd8fa"
+    },
+    "createdAt": "2025-09-29T03:01:39.611Z"
+  },
+  {
+    "id": "a211dd34-1a5c-4609-8ba6-6cce1ab4c970",
+    "type": "createCustomField",
+    "description": "Created custom field: Campo Dropdown",
+    "entityType": "board",
+    "entityId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "fieldType": "dropdown",
+      "customFieldId": "b0b50cab-24d3-426a-b53d-4a34ef663029"
+    },
+    "createdAt": "2025-09-29T03:01:39.637Z"
+  },
+  {
+    "id": "5f37cb1b-f7b5-43fb-85be-f65ad489f22e",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": "2025-09-30T03:01:39.657Z",
+        "updatedAt": "2025-09-29T03:01:39.659Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:01:39.673Z"
+  },
+  {
+    "id": "e495e6d3-0011-4a8a-b42f-8815513428a1",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": "2025-10-06T03:01:39.684Z",
+        "updatedAt": "2025-09-29T03:01:39.686Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:01:39.695Z"
+  },
+  {
+    "id": "3c369791-26c6-4a09-9b08-a11ddc977780",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": null,
+        "updatedAt": "2025-09-29T03:01:39.705Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:01:39.718Z"
+  },
+  {
+    "id": "f76a762d-1e6f-40e9-ae79-ae0c8633f04c",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "location": "São Paulo, Brasil",
+        "updatedAt": "2025-09-29T03:01:39.733Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:01:39.745Z"
+  },
+  {
+    "id": "8705a57a-9a1b-4813-bb9b-ac01512354a4",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "updatedAt": "2025-09-29T03:01:39.752Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:01:39.765Z"
+  },
+  {
+    "id": "53d62aa6-30aa-4a9f-88a7-57a293624494",
+    "type": "moveCard",
+    "description": "Moved card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "newListId": "cd21d6ac-128c-4daf-abed-87c2a833b726",
+      "newPosition": 0
+    },
+    "createdAt": "2025-09-29T03:01:39.833Z"
+  },
+  {
+    "id": "b5c8c0fc-00ce-401e-a3a8-0c4ad770df73",
+    "type": "moveCard",
+    "description": "Moved card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "newListId": "f0a198ee-65e1-475a-93eb-cdb6d5c76ab2",
+      "newPosition": 0
+    },
+    "createdAt": "2025-09-29T03:01:39.876Z"
+  },
+  {
+    "id": "572484f1-4324-445e-ad64-0eb7755ece8b",
+    "type": "updateCard",
+    "description": "Updated card: Teste - Título Atualizado",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "userId": "550e8400-e29b-41d4-a716-446655440000",
+    "metadata": {
+      "changes": {
+        "dueDate": "2025-09-30T15:00:00.000Z",
+        "updatedAt": "2025-09-29T03:05:24.610Z"
+      }
+    },
+    "createdAt": "2025-09-29T03:05:24.623Z"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "bc471c8d-bd2d-44af-a6e0-860d4fbf2d14",
+    "checklistId": "80820df6-a3bb-4f30-8e51-da16463b908d",
+    "title": "Criar formulário de login",
+    "completed": true,
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:09.691Z",
+    "updatedAt": "2025-09-29T02:58:09.691Z"
+  },
+  {
+    "id": "140ad271-4d3d-4776-8a70-22ebbe2d0d2a",
+    "checklistId": "80820df6-a3bb-4f30-8e51-da16463b908d",
+    "title": "Implementar validação",
+    "completed": true,
+    "position": 1,
+    "createdAt": "2025-09-29T02:58:09.694Z",
+    "updatedAt": "2025-09-29T02:58:09.694Z"
+  },
+  {
+    "id": "2079ee31-d844-4485-a93b-61179f6b7717",
+    "checklistId": "80820df6-a3bb-4f30-8e51-da16463b908d",
+    "title": "Adicionar testes unitários",
+    "completed": false,
+    "position": 2,
+    "createdAt": "2025-09-29T02:58:09.699Z",
+    "updatedAt": "2025-09-29T02:58:09.699Z"
+  },
+  {
+    "id": "462ca971-3c3e-4541-9f34-051df4f59c25",
+    "checklistId": "80820df6-a3bb-4f30-8e51-da16463b908d",
+    "title": "Testar integração",
+    "completed": false,
+    "position": 3,
+    "createdAt": "2025-09-29T02:58:09.702Z",
+    "updatedAt": "2025-09-29T02:58:09.702Z"
+  },
+  {
+    "id": "531dacaa-2f8b-4d05-8a21-f5913fda2f9d",
+    "checklistId": "80820df6-a3bb-4f30-8e51-da16463b908d",
+    "title": "Atualizar documentação",
+    "completed": false,
+    "position": 4,
+    "createdAt": "2025-09-29T02:58:09.706Z",
+    "updatedAt": "2025-09-29T02:58:09.706Z"
+  },
+  {
+    "id": "00691100-2e83-4927-a9bc-23f431636b18",
+    "checklistId": "494c7b23-d73a-41e6-a4ad-9179b8ba8813",
+    "title": "Reproduzir o problema",
+    "completed": true,
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:09.714Z",
+    "updatedAt": "2025-09-29T02:58:09.714Z"
+  },
+  {
+    "id": "11b32aad-41bf-4e3d-8e32-5f211fbb196e",
+    "checklistId": "494c7b23-d73a-41e6-a4ad-9179b8ba8813",
+    "title": "Identificar causa raiz",
+    "completed": true,
+    "position": 1,
+    "createdAt": "2025-09-29T02:58:09.718Z",
+    "updatedAt": "2025-09-29T02:58:09.718Z"
+  },
+  {
+    "id": "419512de-2326-4879-bc74-6b1c2773b532",
+    "checklistId": "494c7b23-d73a-41e6-a4ad-9179b8ba8813",
+    "title": "Implementar correção",
+    "completed": false,
+    "position": 2,
+    "createdAt": "2025-09-29T02:58:09.722Z",
+    "updatedAt": "2025-09-29T02:58:09.722Z"
+  },
+  {
+    "id": "26c8e103-f9c2-4187-a40e-1a30c2454790",
+    "checklistId": "494c7b23-d73a-41e6-a4ad-9179b8ba8813",
+    "title": "Testar correção",
+    "completed": false,
+    "position": 3,
+    "createdAt": "2025-09-29T02:58:09.726Z",
+    "updatedAt": "2025-09-29T02:58:09.726Z"
+  },
+  {
+    "id": "006925ef-9dbb-4fab-a877-987c36ad515f",
+    "checklistId": "26a3f727-7258-4718-9680-0680b05bc52c",
+    "title": "Criar formulário de login",
+    "completed": true,
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:27.292Z",
+    "updatedAt": "2025-09-29T02:58:27.292Z"
+  },
+  {
+    "id": "db8b6997-cbd2-4c8b-924a-40272d3ad2ab",
+    "checklistId": "26a3f727-7258-4718-9680-0680b05bc52c",
+    "title": "Implementar validação",
+    "completed": true,
+    "position": 1,
+    "createdAt": "2025-09-29T02:58:27.295Z",
+    "updatedAt": "2025-09-29T02:58:27.295Z"
+  },
+  {
+    "id": "fffc7036-fe19-4ecd-b0cc-add5acaddf93",
+    "checklistId": "26a3f727-7258-4718-9680-0680b05bc52c",
+    "title": "Adicionar testes unitários",
+    "completed": false,
+    "position": 2,
+    "createdAt": "2025-09-29T02:58:27.300Z",
+    "updatedAt": "2025-09-29T02:58:27.300Z"
+  },
+  {
+    "id": "888a3ac9-f872-4712-ae2e-10bdab266415",
+    "checklistId": "26a3f727-7258-4718-9680-0680b05bc52c",
+    "title": "Testar integração",
+    "completed": false,
+    "position": 3,
+    "createdAt": "2025-09-29T02:58:27.303Z",
+    "updatedAt": "2025-09-29T02:58:27.303Z"
+  },
+  {
+    "id": "f5959dca-3be3-4b45-91ef-ff88926f3104",
+    "checklistId": "26a3f727-7258-4718-9680-0680b05bc52c",
+    "title": "Atualizar documentação",
+    "completed": false,
+    "position": 4,
+    "createdAt": "2025-09-29T02:58:27.305Z",
+    "updatedAt": "2025-09-29T02:58:27.305Z"
+  },
+  {
+    "id": "c8da9483-673e-429a-ae4a-ce26058280cf",
+    "checklistId": "bfe29035-e752-4d93-8b86-364c768c19d8",
+    "title": "Reproduzir o problema",
+    "completed": true,
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:27.311Z",
+    "updatedAt": "2025-09-29T02:58:27.311Z"
+  },
+  {
+    "id": "7e9c2ca7-59c3-4e34-acb8-4c0e44fd595b",
+    "checklistId": "bfe29035-e752-4d93-8b86-364c768c19d8",
+    "title": "Identificar causa raiz",
+    "completed": true,
+    "position": 1,
+    "createdAt": "2025-09-29T02:58:27.315Z",
+    "updatedAt": "2025-09-29T02:58:27.315Z"
+  },
+  {
+    "id": "8a0b03b3-27c9-4e35-b7a4-f7ecbfa0afac",
+    "checklistId": "bfe29035-e752-4d93-8b86-364c768c19d8",
+    "title": "Implementar correção",
+    "completed": false,
+    "position": 2,
+    "createdAt": "2025-09-29T02:58:27.318Z",
+    "updatedAt": "2025-09-29T02:58:27.318Z"
+  },
+  {
+    "id": "97cd2e1b-bd3d-404d-a45f-36699a5a9697",
+    "checklistId": "bfe29035-e752-4d93-8b86-364c768c19d8",
+    "title": "Testar correção",
+    "completed": false,
+    "position": 3,
+    "createdAt": "2025-09-29T02:58:27.320Z",
+    "updatedAt": "2025-09-29T02:58:27.320Z"
+  },
+  {
+    "id": "4c32c132-2dde-4d2a-bf72-ea24d9b72ca3",
+    "checklistId": "b2bdf7b5-0ea2-42be-90cd-64c2c151d6f8",
+    "title": "dastr",
+    "completed": false,
+    "position": 0,
+    "createdAt": "2025-09-29T03:05:49.796Z",
+    "updatedAt": "2025-09-29T03:05:49.796Z"
+  },
+  {
+    "id": "15523783-16ef-44d5-9964-c17bc184c467",
+    "checklistId": "b2bdf7b5-0ea2-42be-90cd-64c2c151d6f8",
+    "title": "jjjjj",
+    "completed": false,
+    "position": 1,
+    "createdAt": "2025-09-29T03:05:55.723Z",
+    "updatedAt": "2025-09-29T03:05:55.723Z"
+  }
+]

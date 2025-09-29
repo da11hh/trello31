@@ -1,0 +1,155 @@
+[
+  {
+    "id": "3ca1735b-c4ee-44e6-baef-89fad1a8c256",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Bug",
+    "color": "red",
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:09.527Z",
+    "updatedAt": "2025-09-29T02:58:09.527Z"
+  },
+  {
+    "id": "b7299b2f-66d8-41a5-aa82-f3bec60526db",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Feature",
+    "color": "green",
+    "position": 1,
+    "createdAt": "2025-09-29T02:58:09.533Z",
+    "updatedAt": "2025-09-29T02:58:09.533Z"
+  },
+  {
+    "id": "269f1c03-cc09-4c35-9188-826b05a25969",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Urgente",
+    "color": "orange",
+    "position": 2,
+    "createdAt": "2025-09-29T02:58:09.537Z",
+    "updatedAt": "2025-09-29T02:58:09.537Z"
+  },
+  {
+    "id": "cd916f49-1556-4a0e-a58b-8c34e54f2d77",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Documentação",
+    "color": "blue",
+    "position": 3,
+    "createdAt": "2025-09-29T02:58:09.542Z",
+    "updatedAt": "2025-09-29T02:58:09.542Z"
+  },
+  {
+    "id": "eddc9c8e-06dc-4b75-a8ae-076867f1ed91",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Revisão",
+    "color": "yellow",
+    "position": 4,
+    "createdAt": "2025-09-29T02:58:09.545Z",
+    "updatedAt": "2025-09-29T02:58:09.545Z"
+  },
+  {
+    "id": "92fa9fda-2c44-4290-88de-73de56e74f87",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Backend",
+    "color": "purple",
+    "position": 5,
+    "createdAt": "2025-09-29T02:58:09.550Z",
+    "updatedAt": "2025-09-29T02:58:09.550Z"
+  },
+  {
+    "id": "8bf2065c-ebff-4096-bcc0-bd77140bd86f",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Frontend",
+    "color": "pink",
+    "position": 6,
+    "createdAt": "2025-09-29T02:58:09.554Z",
+    "updatedAt": "2025-09-29T02:58:09.554Z"
+  },
+  {
+    "id": "c6c601ff-c592-424e-9fe9-cea505253c7b",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Bug",
+    "color": "red",
+    "position": 0,
+    "createdAt": "2025-09-29T02:58:27.130Z",
+    "updatedAt": "2025-09-29T02:58:27.130Z"
+  },
+  {
+    "id": "d87030d2-df5b-4d87-9fd0-17352ec73bd8",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Feature",
+    "color": "green",
+    "position": 1,
+    "createdAt": "2025-09-29T02:58:27.140Z",
+    "updatedAt": "2025-09-29T02:58:27.140Z"
+  },
+  {
+    "id": "acb411f0-5d1a-41b6-8e37-f25354bde04a",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Urgente",
+    "color": "orange",
+    "position": 2,
+    "createdAt": "2025-09-29T02:58:27.149Z",
+    "updatedAt": "2025-09-29T02:58:27.149Z"
+  },
+  {
+    "id": "096d9b72-7f9f-4da1-8121-4c3b90698846",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Revisão",
+    "color": "yellow",
+    "position": 4,
+    "createdAt": "2025-09-29T02:58:27.158Z",
+    "updatedAt": "2025-09-29T02:58:27.158Z"
+  },
+  {
+    "id": "dd1ce4e9-6218-42fd-8934-c2832974b1b5",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Backend",
+    "color": "purple",
+    "position": 5,
+    "createdAt": "2025-09-29T02:58:27.162Z",
+    "updatedAt": "2025-09-29T02:58:27.162Z"
+  },
+  {
+    "id": "5091eb3c-691b-4733-a8f7-b8ffdff03008",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Frontend",
+    "color": "pink",
+    "position": 6,
+    "createdAt": "2025-09-29T02:58:27.165Z",
+    "updatedAt": "2025-09-29T02:58:27.165Z"
+  },
+  {
+    "id": "6fac1791-42af-4240-af13-7c540823a9de",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Teste Importante",
+    "color": "orange",
+    "position": 0,
+    "createdAt": "2025-09-29T03:00:03.351Z",
+    "updatedAt": "2025-09-29T03:00:03.369Z"
+  },
+  {
+    "id": "731ed186-374e-4d75-84fc-cfa534170c33",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Teste Importante",
+    "color": "orange",
+    "position": 0,
+    "createdAt": "2025-09-29T03:00:35.412Z",
+    "updatedAt": "2025-09-29T03:00:35.433Z"
+  },
+  {
+    "id": "8b602ec2-8471-41fb-96af-1f3c0f7da95f",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Teste Importante",
+    "color": "orange",
+    "position": 0,
+    "createdAt": "2025-09-29T03:01:38.834Z",
+    "updatedAt": "2025-09-29T03:01:38.868Z"
+  },
+  {
+    "id": "ee0a3384-da5b-44ca-9f70-ecac9dc85462",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Documentação",
+    "color": "blue",
+    "position": 3,
+    "createdAt": "2025-09-29T02:58:27.155Z",
+    "updatedAt": "2025-09-29T03:04:56.298Z"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "exportedAt": "2025-09-29T03:17:37.981Z",
+  "version": "1.0.0",
+  "description": "Exportação completa do sistema Kanban",
+  "tables": [
+    "users",
+    "workspaces",
+    "boards",
+    "board-lists",
+    "cards",
+    "labels",
+    "board-members",
+    "card-members",
+    "card-labels",
+    "checklists",
+    "checklist-items",
+    "attachments",
+    "comments",
+    "custom-fields",
+    "custom-field-values",
+    "activities",
+    "pages"
+  ],
+  "includesUploads": true,
+  "totalRecords": {
+    "users": 1,
+    "workspaces": 4,
+    "boards": 3,
+    "lists": 14,
+    "cards": 12,
+    "labels": 17,
+    "workspaceMembers": 0,
+    "cardMembers": 5,
+    "cardLabels": 18,
+    "checklists": 7,
+    "checklistItems": 20,
+    "attachments": 1,
+    "comments": 6,
+    "customFields": 25,
+    "customFieldValues": 10,
+    "activities": 54
+  }
+}

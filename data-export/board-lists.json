@@ -1,0 +1,142 @@
+[
+  {
+    "id": "80f3624f-f950-4724-bfd1-fdb10c1d271e",
+    "title": "Backlog",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "position": 0,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:09.499Z",
+    "updatedAt": "2025-09-29T02:58:09.499Z"
+  },
+  {
+    "id": "1e7c992d-d262-4f7e-8837-e941a3471e77",
+    "title": "Em Desenvolvimento",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "position": 1,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:09.505Z",
+    "updatedAt": "2025-09-29T02:58:09.505Z"
+  },
+  {
+    "id": "34f982a8-f59e-47ee-9abb-1c61c3057943",
+    "title": "Revisão",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "position": 2,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:09.510Z",
+    "updatedAt": "2025-09-29T02:58:09.510Z"
+  },
+  {
+    "id": "f8892c9c-c210-46b5-8682-14b8c65d4acd",
+    "title": "Testando",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "position": 3,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:09.514Z",
+    "updatedAt": "2025-09-29T02:58:09.514Z"
+  },
+  {
+    "id": "9d163b15-06b0-44c9-b26f-b851d0643da5",
+    "title": "Concluído",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "position": 4,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:09.521Z",
+    "updatedAt": "2025-09-29T02:58:09.521Z"
+  },
+  {
+    "id": "f0a198ee-65e1-475a-93eb-cdb6d5c76ab2",
+    "title": "Backlog",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "position": 0,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:27.108Z",
+    "updatedAt": "2025-09-29T02:58:27.108Z"
+  },
+  {
+    "id": "0d21114f-4876-45e0-91e8-d95c44729ea5",
+    "title": "Em Desenvolvimento",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "position": 1,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:27.113Z",
+    "updatedAt": "2025-09-29T02:58:27.113Z"
+  },
+  {
+    "id": "7f8d43e4-4ef5-4d61-bd10-2a9f9f291cd6",
+    "title": "Revisão",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "position": 2,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:27.118Z",
+    "updatedAt": "2025-09-29T02:58:27.118Z"
+  },
+  {
+    "id": "59d9e03f-85b3-491a-abd8-9bceb3997d81",
+    "title": "Testando",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "position": 3,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:27.122Z",
+    "updatedAt": "2025-09-29T02:58:27.122Z"
+  },
+  {
+    "id": "0883dd0f-ac1e-479f-a0c7-4aa39887fae7",
+    "title": "Concluído",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "position": 4,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T02:58:27.127Z",
+    "updatedAt": "2025-09-29T02:58:27.127Z"
+  },
+  {
+    "id": "d94da474-80b9-4ea0-80fe-4642e3eea965",
+    "title": "Lista de Teste",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "position": 1,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T03:00:03.690Z",
+    "updatedAt": "2025-09-29T03:00:03.690Z"
+  },
+  {
+    "id": "b0489923-8056-48d1-a004-2c9ea64bff92",
+    "title": "Lista de Teste",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "position": 1,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T03:00:35.767Z",
+    "updatedAt": "2025-09-29T03:00:35.767Z"
+  },
+  {
+    "id": "cd21d6ac-128c-4daf-abed-87c2a833b726",
+    "title": "Lista de Teste",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "position": 1,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T03:01:39.778Z",
+    "updatedAt": "2025-09-29T03:01:39.778Z"
+  },
+  {
+    "id": "5bfe2b00-a676-40ef-9738-f350ac859eff",
+    "title": "Test List",
+    "boardId": "258d12aa-e08d-4f8f-b8e0-281d3d2077de",
+    "position": 0,
+    "color": null,
+    "archivedAt": null,
+    "createdAt": "2025-09-29T03:15:42.866Z",
+    "updatedAt": "2025-09-29T03:15:42.866Z"
+  }
+]

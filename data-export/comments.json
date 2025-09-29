@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f78fb04b-3770-4706-8198-3c587337033c",
+    "content": "Começando o desenvolvimento da autenticação. Vou usar JWT para os tokens.",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "parentId": null,
+    "createdById": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T02:58:27.327Z",
+    "updatedAt": "2025-09-29T02:58:27.328Z"
+  },
+  {
+    "id": "fffc67da-1b20-4285-92d2-204808682899",
+    "content": "Validação de formulários implementada com React Hook Form + Zod.",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "parentId": null,
+    "createdById": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T02:58:27.332Z",
+    "updatedAt": "2025-09-29T02:58:27.332Z"
+  },
+  {
+    "id": "be115640-52a3-4f94-a4e6-fd9d041cad78",
+    "content": "Bug identificado no filtro de listas. Working on it!",
+    "entityType": "card",
+    "entityId": "1e77837b-dff7-456c-bb04-2ac30a6acfca",
+    "parentId": null,
+    "createdById": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T02:58:27.334Z",
+    "updatedAt": "2025-09-29T02:58:27.335Z"
+  },
+  {
+    "id": "7da1b2a4-b11e-4a98-bf17-db2359f5181a",
+    "content": "Este é um comentário de teste para verificar a funcionalidade",
+    "entityType": "card",
+    "entityId": "48c8c243-b66d-412f-8cb0-153b6c6f02a6",
+    "parentId": null,
+    "createdById": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T03:00:03.539Z",
+    "updatedAt": "2025-09-29T03:00:03.539Z"
+  },
+  {
+    "id": "bbb70612-5968-4e6a-85e9-df8118fa2027",
+    "content": "Este é um comentário de teste para verificar a funcionalidade",
+    "entityType": "card",
+    "entityId": "6473839a-5099-49bc-8a13-ba8bea1fcccc",
+    "parentId": null,
+    "createdById": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T03:00:35.612Z",
+    "updatedAt": "2025-09-29T03:00:35.612Z"
+  },
+  {
+    "id": "da93b57f-ae44-4041-a094-6d26865ad04a",
+    "content": "Este é um comentário de teste para verificar a funcionalidade",
+    "entityType": "card",
+    "entityId": "6127911b-d27a-4b4e-92f5-705fa28735bd",
+    "parentId": null,
+    "createdById": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T03:01:39.346Z",
+    "updatedAt": "2025-09-29T03:01:39.346Z"
+  }
+]

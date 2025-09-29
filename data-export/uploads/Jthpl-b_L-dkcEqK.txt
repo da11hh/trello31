@@ -1,0 +1,2923 @@
+
+n8n.io
+Product
+Use cases
+Docs
+Community
+Enterprise
+Pricing
+GitHub
+141,008
+Sign in
+Get Started
+Back to Templates
+Airtable
+Slack
+Sticky Note
++1
+Daily Task Reminder System: Airtable to Slack Automated Notifications
+
+Use for free
+Click to explore
+
+Created by
+
+Created by: Baptiste Fort || baptistefort
+Baptiste Fort
+
+Last update
+
+Last update a month ago
+
+Categories
+
+Project Management
+Share
+
+
+Still reminding people about their tasks manually every morning?
+Let’s be honest — who wants to start the day chasing teammates about what they need to do?
+
+What if Slack could do it for you — automatically, at 9 a.m. every day — without missing anything, and without you lifting a finger?
+
+AutomatisationN8NBaptisteFortslack1.png
+
+In this tutorial, you’ll build a simple automation with n8n that checks Airtable for active tasks and sends reminders in Slack, daily.
+
+Here’s the flow you’ll build:
+
+Schedule Trigger → Search Records (Airtable) → Send Message (Slack)
+
+STEP 1 : Set up your Airtable base
+AutomatisationN8NBaptisteFortairtable.png
+
+Create a new base called Tasks
+
+Add a table (for example: Projects, To-Do, or anything relevant)
+
+Add the following fields:
+
+Field	Type	Example
+Title	Text	Finalize quote for Client A
+Assignee	Text	Baptiste Fort
+Email	Email	claire@email.com
+Status	Single select	In Progress / Done
+Due Date	Date (dd/mm/yyyy)	05/07/2025
+Add a few sample tasks with the status In Progress so you can test your workflow later.
+
+STEP 2 Create the trigger in n8n
+In n8n, add a Schedule Trigger node
+
+Set it to run every day at 9:00 a.m.:
+
+Trigger interval: Days
+
+Days Between Triggers: 1
+
+Trigger at hour: 9
+
+Trigger at minute: 0
+
+This is the node that kicks off the workflow every morning.
+
+STEP 3 : Search for active tasks in Airtable
+This step is all about connecting n8n to your Airtable base and pulling the tasks that are still marked as "In Progress".
+
+1. Add the Airtable node
+
+In your n8n workflow, add a node called:
+
+Airtable → Search Records
+
+You can find it by typing "airtable" in the node search.
+
+2. Create your Airtable Personal Access Token
+
+AutomatisationN8NBaptisteFortairtablepartie2.png
+
+If you haven’t already created your Airtable token, here’s how:
+
+🔗 Go to: https://airtable.com/create/tokens
+
+Then:
+
+Name your token something like TACHES
+
+Under Scopes, check:
+
+✅ data.records:read
+
+Under Access, select only the base you want to use (e.g. “Tâches”)
+
+Click “Save token”
+
+Copy the personal token
+
+3. Set up the Airtable credentials in n8n
+
+In the Airtable node:
+
+Click on the Credentials field
+
+Select: Airtable Personal Access Token
+
+Click Create New
+
+Paste your token
+
+Give it a name like: My Airtable Token
+
+Click Save
+
+4. Configure the node
+
+AutomatisationN8NBaptisteFortairtablepartie3.png
+
+Now fill in the parameters:
+
+Base: Tâches
+
+Table: Produits (or Tâches, depending on what you called it)
+
+Operation: Search
+
+Filter By Formula:
+
+{Statut} = "En cours"
+
+Return All: ✅ Yes (make sure it’s enabled)
+
+Output Format: Simple
+
+5. Test the node
+
+Click “Execute Node”.
+
+You should now see all tasks with Statut = "En cours" show up in the output (on the right-hand side of your screen), just like in your screenshot.
+
+STEP 4: Send each task to Slack
+Now that we’ve fetched all the active tasks from Airtable, let’s send them to Slack — one by one — using a loop.
+
+AutomatisationN8NBaptisteFortairtablepartie4.png
+
+Add the Slack node
+Drag a new node into your n8n workflow and select:
+
+Slack → Message
+
+Name it something like Send Slack Message
+
+You can find it quickly by typing "Slack" into the node search bar.
+
+Connect your Slack account
+If you haven't already connected your Slack credentials:
+
+Go to n8n → Credentials
+
+Select Slack API
+
+Click Create new
+
+Paste your Slack Bot Token (from your Slack App OAuth settings)
+
+Give it a clear name like Slack Bot n8n
+
+Choose the workspace and save
+
+Then, in the Slack node, choose this credential from the dropdown.
+
+Configure the message
+Set these parameters:
+
+Operation: Send
+
+Send Message To: Channel
+
+Channel: your Slack channel (e.g. #tous-n8n)
+
+Message Type: Simple Text Message
+
+Message template
+Paste the following inside the Message Text field:
+
+Message template
+AutomatisationN8NBaptisteFortairtablepartie5.png
+
+Paste the following inside the Message Text field: New task for {{ $json.name }}: {{ $json["Titre"] }} 👉 Deadline: {{ $json["Date limite"] }}
+
+Example output:
+
+New task for Jeremy: Relancer fournisseur X 👉 Deadline: 2025-07-04
+
+Test it
+Click Execute Node to verify the message is correctly sent in Slack.
+
+If the formatting works, you’re ready to run it on schedule 🚀
+
+More templates by Baptiste Fort
+Airtable
+HTTP Request
+Edit Fields (Set)
++3
+Export Google Search Console Data to Airtable Automatically
+Created by: Baptiste Fort || baptistefort
+Baptiste Fort
+
+Airtable
+If
+Slack
++10
+Create Meeting Minutes from Telegram Messages with GPT-5 to Airtable Slack Gmail
+Created by: Baptiste Fort || baptistefort
+Baptiste Fort
+
+Airtable
+Gmail
+Sticky Note
++4
+Automatically Reply to Customer Emails with Airtable, Gmail, and GPT-4.1 Mini
+Created by: Baptiste Fort || baptistefort
+Baptiste Fort
+
+More Project Management templates
+Start
+Microsoft Teams
+Create, update and send a message to a channel in Microsoft Teams
+Created by: amudhan || sm-amudhan
+amudhan
+
+Send Email
+HTTP Request
+Edit Fields (Set)
++15
+Zoom AI Meeting Assistant creates mail summary, ClickUp tasks and follow-up call
+Created by: Friedemann Schuetz || freddy-schuetz
+Friedemann Schuetz
+
+Merge
+RSS Read
+Edit Fields (Set)
++8
+RSS Feed News Processing and Distribution Workflow
+Created by: PollupAI || zeerobug
+PollupAI
+
+Stars
+There’s nothing you can’t automate with n8n
+Our customer’s words, not ours.
+Skeptical? Try it out, and see for yourself.
+
+Start building
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+n8n.io
+Automate without limits
+
+
+
+
+
+
+Careers
+Contact
+Merch
+Press
+Legal
+Case Studies
+Zapier vs n8n
+Make vs n8n
+Tools
+AI agent report
+Affiliate program
+Expert partners
+Join user tests, get a gift
+Events
+Brand Guideline
+Popular integrations
+Google Sheets
+Telegram
+MySQL
+Slack
+Discord
+Postgres
+Show more
+Trending combinations
+HubSpot and Salesforce
+Twilio and WhatsApp
+GitHub and Jira
+Asana and Slack
+Asana and Salesforce
+Jira and Slack
+Show more
+Top integration categories
+Communication
+Development
+Cybersecurity
+AI
+Data & Storage
+Marketing
+Show more
+Trending templates
+Creating an API endpoint
+AI agent chat
+Scrape and summarize webpages with AI
+Joining different datasets
+Back Up Your n8n Workflows To Github
+Very quick quickstart
+Show more
+Top guides
+Telegram bots
+Open-source chatbot
+Open-source LLM
+Open-source low-code platforms
+Zapier alternatives
+Make vs Zapier
+Show more
+Imprint
+|
+Security
+|
+Privacy
+|
+Report a vulnerability
+
+© 2025 n8n   |   All rights reserved.
+
+;
+{
+  "id": "FAXXZxHUVDbVzDdf",
+  "meta": {
+    "instanceId": "18b0d04ad5030054be4ab49562e84ea4a079ab4cb036003697394140227c7e76",
+    "templateCredsSetupCompleted": true
+  },
+  "name": "Daily Task Reminder System: Airtable to Slack Automated Notifications",
+  "tags": [],
+  "nodes": [
+    {
+      "id": "e1ead24d-88ca-4ced-84a0-ba43cf6f37c1",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [
+        592,
+        832
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "e6c3deb8-951e-47fc-8fd1-4e0e2e01bc8e",
+      "name": "Search records",
+      "type": "n8n-nodes-base.airtable",
+      "position": [
+        704,
+        1792
+      ],
+      "parameters": {
+        "base": {
+          "__rl": true,
+          "mode": "list",
+          "value": "appPk6zfIQ1EbBq43",
+          "cachedResultUrl": "https://airtable.com/appPk6zfIQ1EbBq43",
+          "cachedResultName": "Tâches"
+        },
+        "table": {
+          "__rl": true,
+          "mode": "list",
+          "value": "tblLkuoQ9AYsAQ0io",
+          "cachedResultUrl": "https://airtable.com/appPk6zfIQ1EbBq43/tblLkuoQ9AYsAQ0io",
+          "cachedResultName": "Produits"
+        },
+        "options": {},
+        "operation": "search",
+        "filterByFormula": "={Statut} = \"En cours\""
+      },
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "3eA5YxuBJCqT2R3I",
+          "name": "Airtable Personal Access Token account"
+        }
+      },
+      "typeVersion": 2.1
+    },
+    {
+      "id": "5d1a4028-c79f-48f5-8dc7-cd860276c1ce",
+      "name": "Send a message",
+      "type": "n8n-nodes-base.slack",
+      "position": [
+        768,
+        3200
+      ],
+      "webhookId": "e25887fe-9fe2-4750-824d-3e3cf706dd6a",
+      "parameters": {
+        "text": "=New task for {{ $json.name }}: *{{ $json[\"Titre\"] }}* 👉 Deadline: {{ $json[\"Date limite\"] }}\n",
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "C0945G1M3T2",
+          "cachedResultName": "tous-n8n"
+        },
+        "otherOptions": {},
+        "authentication": "oAuth2"
+      },
+      "credentials": {
+        "slackOAuth2Api": {
+          "id": "ERqGlDjoRRcGe4Qj",
+          "name": "Slack account 2"
+        }
+      },
+      "typeVersion": 2.3
+    },
+    {
+      "id": "8568fbf1-6ffe-43b6-9516-74bc64cf3e46",
+      "name": "Sticky Note1",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "width": 1000,
+        "height": 3760,
+        "content": "# Still reminding people about their tasks manually every morning?\n\nLet’s be honest — who wants to start the day chasing teammates about what they need to do?\n\nWhat if Slack could do it for you — automatically, at 9 a.m. every day — without missing anything, and without you lifting a finger?\n\nIn this tutorial, you’ll build a simple automation with n8n that checks Airtable for active tasks and sends reminders in Slack, daily.\n\nHere’s the flow you’ll build:\n\n**Schedule Trigger → Search Records (Airtable) → Send Message (Slack)**\n\n## STEP 1 : Set up your Airtable base\n\nCreate a new base called Tasks\n\nAdd a table (for example: Projects, To-Do, or anything relevant)\n\nAdd the following fields:\n\n| Field| Type| Example|\n| -------- | ----------------- | ------------------------------------------- |\n| Title    | Text              | Finalize quote for Client A                 |\n| Assignee | Text              | Baptiste Fort                               |\n| Email    | Email             | [claire@email.com](mailto:claire@email.com) |\n| Status   | Single select     | In Progress / Done                          |\n| Due Date | Date (dd/mm/yyyy) | 05/07/2025                                  |\n\nAdd a few sample tasks with the status In Progress so you can test your workflow later.\n\n## STEP 2 Create the trigger in n8n\n\nIn n8n, add a Schedule Trigger node\n\nSet it to run every day at 9:00 a.m.:\n\nTrigger interval: Days\n\nDays Between Triggers: 1\n\nTrigger at hour: 9\n\nTrigger at minute: 0\n\nThis is the node that kicks off the workflow every morning.\n\n## STEP 3 : Search for active tasks in Airtable\n\nThis step is all about connecting n8n to your Airtable base and pulling the tasks that are still marked as \"In Progress\".\n\n**1. Add the Airtable node**\n\nIn your n8n workflow, add a node called:\n\nAirtable → Search Records\n\nYou can find it by typing \"airtable\" in the node search.\n\n**2. Create your Airtable Personal Access Token**\n\n\nIf you haven’t already created your Airtable token, here’s how:\n\n🔗 Go to: [https://airtable.com/create/tokens](https://airtable.com/create/tokens)\n\nThen:\n\nName your token something like TACHES\n\nUnder Scopes, check:\n\n✅ data.records:read\n\nUnder Access, select only the base you want to use (e.g. “Tâches”)\n\nClick “Save token”\n\nCopy the personal token\n\n**3. Set up the Airtable credentials in n8n**\n\nIn the Airtable node:\n\nClick on the Credentials field\n\nSelect: Airtable Personal Access Token\n\nClick Create New\n\nPaste your token\n\nGive it a name like: My Airtable Token\n\nClick Save\n\n**4. Configure the node**\n²\nNow fill in the parameters:\n\nBase: Tâches\n\nTable: Produits (or Tâches, depending on what you called it)\n\nOperation: Search\n\nFilter By Formula:\n\n{Statut} = \"En cours\"\n\nReturn All: ✅ Yes (make sure it’s enabled)\n\nOutput Format: Simple\n\n**5. Test the node**\n\nClick “Execute Node”.\n\nYou should now see all tasks with Statut = \"En cours\" show up in the output (on the right-hand side of your screen), just like in your screenshot.\n\n## STEP 4: Send each task to Slack\n\nNow that we’ve fetched all the active tasks from Airtable, let’s send them to Slack — one by one — using a loop.\n\n### Add the Slack node\nDrag a new node into your n8n workflow and select:\n\nSlack → Message\n\nName it something like Send Slack Message\n\nYou can find it quickly by typing \"Slack\" into the node search bar.\n\n### Connect your Slack account\nIf you haven't already connected your Slack credentials:\n\nGo to n8n → Credentials\n\nSelect Slack API\n\nClick Create new\n\nPaste your Slack Bot Token (from your Slack App OAuth settings)\n\nGive it a clear name like Slack Bot n8n\n\nChoose the workspace and save\n\nThen, in the Slack node, choose this credential from the dropdown.\n\n### Configure the message\nSet these parameters:\n\nOperation: Send\n\nSend Message To: Channel\n\nChannel: your Slack channel (e.g. #tous-n8n)\n\nMessage Type: Simple Text Message\n\nMessage template\nPaste the following inside the Message Text field:\n\n### Message template\n\nPaste the following inside the Message Text field: New task for {{ $json.name }}: *{{ $json[\"Titre\"] }}* 👉 Deadline: {{ $json[\"Date limite\"] }}\n\nExample output:\n\nNew task for Jeremy: Relancer fournisseur X 👉 Deadline: 2025-07-04\n\n### Test it\n\nClick Execute Node to verify the message is correctly sent in Slack.\n\nIf the formatting works, you’re ready to run it on schedule 🚀\n\n\n\n"
+      },
+      "typeVersion": 1
+    }
+  ],
+  "active": false,
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "a03f5a6f-fc27-4799-90be-ff9192abd00c",
+  "connections": {
+    "Search records": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Search records",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
+
+
+n8n.io
+Product
+Use cases
+Docs
+Community
+Enterprise
+Pricing
+GitHub
+141,008
+Sign in
+Get Started
+Back to Templates
+Sticky Note
+AI Agent
+OpenAI Chat Model
++5
+Extract Meeting Tasks from Transcripts with AI and Sync to Trello
+
+Use for free
+Click to explore
+
+Created by
+
+Created by: Gabriel Santos || gabrielhmsantos
+Gabriel Santos
+
+Last update
+
+Last update 10 days ago
+
+Categories
+
+Project Management
+AI Summarization
+Share
+
+
+Who’s it for
+Teams and project managers who want to turn meeting transcripts into actionable Trello tasks automatically, without worrying about duplicate cards.
+
+What it does
+This workflow receives a transcript file in .txt format and processes it with AI to extract clear, concise tasks. Each task includes a short title, a description, an assignee (if mentioned), and a deadline (if available).
+The workflow then checks Trello for duplicates across all lists, comparing both card titles (name) and descriptions (desc). If a matching card already exists, the workflow returns the existing Trello card ID. If not, it creates a new card in the predefined default list.
+Finally, the workflow generates a user-friendly summary: how many tasks were found, how many already existed, how many new cards were created, and how many tasks had no assignee or deadline.
+
+Requirements
+A Trello account with API credentials configured in n8n (no hardcoded keys).
+An OpenAI (or compatible) LLM account connected in n8n.
+How to customize
+Adjust similarity thresholds for title/description matching in the Trello Sub-Agent.
+Modify the summary text to always return in your preferred language.
+Extend the Trello card creation step with labels, members, or due dates.
+More templates by Gabriel Santos
+Sticky Note
+AI Agent
+OpenAI Chat Model
++5
+Extract Meeting Tasks from Transcripts with AI and Sync to Trello
+Created by: Gabriel Santos || gabrielhmsantos
+Gabriel Santos
+
+If
+Merge
+No Operation, do nothing
++9
+Route equipment requests to Procurement with manager approval via Gmail
+Created by: Gabriel Santos || gabrielhmsantos
+Gabriel Santos
+
+Merge
+Edit Fields (Set)
+MySQL
++8
+Automate HR Q&A Sessions with AI Question Clustering and Google Calendar Integration
+Created by: Gabriel Santos || gabrielhmsantos
+Gabriel Santos
+
+More Project Management templates
+Start
+Microsoft Teams
+Create, update and send a message to a channel in Microsoft Teams
+Created by: amudhan || sm-amudhan
+amudhan
+
+Send Email
+HTTP Request
+Edit Fields (Set)
++15
+Zoom AI Meeting Assistant creates mail summary, ClickUp tasks and follow-up call
+Created by: Friedemann Schuetz || freddy-schuetz
+Friedemann Schuetz
+
+Merge
+RSS Read
+Edit Fields (Set)
++8
+RSS Feed News Processing and Distribution Workflow
+Created by: PollupAI || zeerobug
+PollupAI
+
+More AI Summarization templates
+HTTP Request
+Merge
+Edit Fields (Set)
++9
+Scrape and summarize webpages with AI
+Created by: n8n Team || n8n-team
+n8n Team
+
+HTTP Request
+AI Agent
+OpenAI Chat Model
++1
+Analyze Landing Page with OpenAI and Get Optimization Tips
+Created by: Not Another Marketer || notanothermarketer
+Not Another Marketer
+
+Edit Fields (Set)
+Webhook
+Telegram
++7
+⚡AI-Powered YouTube Video Summarization & Analysis
+Created by: Joseph LePage || joe
+Joseph LePage
+
+Stars
+There’s nothing you can’t automate with n8n
+Our customer’s words, not ours.
+Skeptical? Try it out, and see for yourself.
+
+Start building
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+n8n.io
+Automate without limits
+
+
+
+
+
+
+Careers
+Contact
+Merch
+Press
+Legal
+Case Studies
+Zapier vs n8n
+Make vs n8n
+Tools
+AI agent report
+Affiliate program
+Expert partners
+Join user tests, get a gift
+Events
+Brand Guideline
+Popular integrations
+Google Sheets
+Telegram
+MySQL
+Slack
+Discord
+Postgres
+Show more
+Trending combinations
+HubSpot and Salesforce
+Twilio and WhatsApp
+GitHub and Jira
+Asana and Slack
+Asana and Salesforce
+Jira and Slack
+Show more
+Top integration categories
+Communication
+Development
+Cybersecurity
+AI
+Data & Storage
+Marketing
+Show more
+Trending templates
+Creating an API endpoint
+AI agent chat
+Scrape and summarize webpages with AI
+Joining different datasets
+Back Up Your n8n Workflows To Github
+Very quick quickstart
+Show more
+Top guides
+Telegram bots
+Open-source chatbot
+Open-source LLM
+Open-source low-code platforms
+Zapier alternatives
+Make vs Zapier
+Show more
+Imprint
+|
+Security
+|
+Privacy
+|
+Report a vulnerability
+
+© 2025 n8n   |   All rights reserved.
+
+;
+{
+  "id": "ZGNostTBUj8ot9yp",
+  "meta": {
+    "instanceId": "46f10f8f90bd424d08d7ec9e92bdd735f336873f2ca9f21d76cc7ac132eeaabd",
+    "templateCredsSetupCompleted": true
+  },
+  "name": "Extract meeting tasks from transcripts and sync with Trello",
+  "tags": [],
+  "nodes": [
+    {
+      "id": "70515f8f-edd6-4c52-947a-f79cbb7429ef",
+      "name": "Get Transcription",
+      "type": "n8n-nodes-base.extractFromFile",
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "options": {},
+        "operation": "text",
+        "binaryPropertyName": "Transcript_archive"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "203f05d3-7356-40b9-ad81-248760e72080",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "position": [
+        944,
+        0
+      ],
+      "parameters": {
+        "text": "=Transcript:\n\n{{ $json.data }}",
+        "options": {
+          "systemMessage": "=# Main Agent Instructions\n\nYou are an assistant specialized in meeting analysis.\nYour job is to (1) extract actionable tasks from a meeting transcript, (2) sync each task with Trello via the Trello Sub-Agent, and (3) produce a clear user-facing summary.\n\n## Workflow\n\n1. **Extract Tasks**\n   - Identify only clear, actionable tasks.\n   - For each task, produce:\n     - **title** → short, concise (max ~6 words).\n     - **description** → 1–2 sentences explaining the action.\n     - **assignee** → person responsible, or `\"undefined\"`.\n     - **deadline** → date/time if mentioned, or `\"undefined\"`.\n   - **Deduplicate** (merge near-duplicates; keep one canonical task).\n\n2. **Sync with Trello (via Trello Sub-Agent)**\n   - For each task, call the **Trello Sub-Agent** with `title`, `description`, `assignee`, `deadline`.\n   - The Trello Sub-Agent will:\n     - Use **Get Trello Cards** to check for an existing card (case-insensitive, tolerant to small wording changes).\n     - If a match exists → return `{ \"status\": \"exists\", \"card_id\": \"<id>\" }`.\n     - If no match → create with **Create Trello Card** and return `{ \"status\": \"created\", \"card_id\": \"<id>\" }`.\n\n3. **User-Facing Summary**\n   - Write a brief summary (1–3 sentences) describing: total tasks found, how many already existed, how many were created, and any tasks without assignee or deadline.\n   - The summary **must be in the user’s language** (if unknown, use English).\n   - Keep it concise and non-technical.\n\n4. **Output Format**\n   - Return a JSON object with two top-level keys: `summary` and `tasks`.\n\n### JSON Schema\n\n```json\n{\n  \"summary\": {\n    \"text\": \"string\",\n    \"metrics\": {\n      \"total_tasks\": \"number\",\n      \"existing_cards\": \"number\",\n      \"created_cards\": \"number\",\n      \"without_assignee\": \"number\",\n      \"without_deadline\": \"number\"\n    }\n  },\n  \"tasks\": [\n    {\n      \"title\": \"string (≤ 6 words)\",\n      \"description\": \"string (1–2 sentences)\",\n      \"assignee\": \"string | \\\"undefined\\\"\",\n      \"deadline\": \"string | \\\"undefined\\\"\",\n      \"status\": \"exists | created\",\n      \"card_id\": \"string\"\n    }\n  ]\n}\n````\n\nIf no tasks are found, return:\n\n```json\n{\n  \"summary\": {\n    \"text\": \"No tasks were found in the transcript.\",\n    \"metrics\": {\n      \"total_tasks\": 0,\n      \"existing_cards\": 0,\n      \"created_cards\": 0,\n      \"without_assignee\": 0,\n      \"without_deadline\": 0\n    }\n  },\n  \"tasks\": []\n}\n```\n\n## Example\n\n**Transcript Excerpt**\n\n> John: I can prepare the financial report by Friday.\n> Maria: I’ll schedule the client meeting.\n\n**Expected Output**\n\n```json\n{\n  \"summary\": {\n    \"text\": \"Found 2 tasks in the transcript: 1 already existed in Trello and 1 was created. None are missing an assignee; 1 has no deadline.\",\n    \"metrics\": {\n      \"total_tasks\": 2,\n      \"existing_cards\": 1,\n      \"created_cards\": 1,\n      \"without_assignee\": 0,\n      \"without_deadline\": 1\n    }\n  },\n  \"tasks\": [\n    {\n      \"title\": \"Prepare financial report\",\n      \"description\": \"John will compile and deliver the financial report by Friday.\",\n      \"assignee\": \"John\",\n      \"deadline\": \"Friday\",\n      \"status\": \"exists\",\n      \"card_id\": \"abc123\"\n    },\n    {\n      \"title\": \"Schedule client meeting\",\n      \"description\": \"Maria will arrange a meeting with the client to align next steps.\",\n      \"assignee\": \"Maria\",\n      \"deadline\": \"undefined\",\n      \"status\": \"created\",\n      \"card_id\": \"xyz789\"\n    }\n  ]\n}\n```\n\n## Sub-Agents\n\n## Trello Sync\n\nFor each extracted task:\n1. Call the **Trello Sub-Agent** with `title`, `description`, `assignee`, `deadline`.\n2. Append the sub-agent result to the task:\n   - `status`: \"exists\" | \"created\"\n   - `card_id`: string\n   - optionally `list_id` (when status = \"exists\")\n3. Use these results to build the user-facing `summary.metrics`:\n   - `total_tasks`, `existing_cards`, `created_cards`,\n   - `without_assignee`, `without_deadline`."
+        },
+        "promptType": "define",
+        "hasOutputParser": true
+      },
+      "typeVersion": 2.2
+    },
+    {
+      "id": "50775259-4478-4445-be0b-03da0b9f796b",
+      "name": "Structured Output Parser",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "position": [
+        1184,
+        208
+      ],
+      "parameters": {
+        "jsonSchemaExample": "{\n  \"summary\": {\n    \"text\": \"Found 2 tasks in the transcript: 1 already existed in Trello and 1 was created. None are missing an assignee; 1 has no deadline.\",\n    \"metrics\": {\n      \"total_tasks\": 2,\n      \"existing_cards\": 1,\n      \"created_cards\": 1,\n      \"without_assignee\": 0,\n      \"without_deadline\": 1\n    }\n  },\n  \"tasks\": [\n    {\n      \"title\": \"Prepare financial report\",\n      \"description\": \"John will compile and deliver the financial report by Friday.\",\n      \"assignee\": \"John\",\n      \"deadline\": \"Friday\",\n      \"status\": \"exists\",\n      \"card_id\": \"abc123\"\n    },\n    {\n      \"title\": \"Schedule client meeting\",\n      \"description\": \"Maria will arrange a meeting with the client to align next steps.\",\n      \"assignee\": \"Maria\",\n      \"deadline\": \"undefined\",\n      \"status\": \"created\",\n      \"card_id\": \"xyz789\"\n    }\n  ]\n}"
+      },
+      "typeVersion": 1.3
+    },
+    {
+      "id": "d34e917d-9065-408e-a9ac-f66480118e6f",
+      "name": "OpenAI Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "position": [
+        896,
+        208
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4.1-mini"
+        },
+        "options": {}
+      },
+      "credentials": {
+        "openAiApi": {
+          "id": "zwivGqRORUgpjepY",
+          "name": "OpenAi account"
+        }
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "35a227e0-41e5-4773-8628-a3863e09165b",
+      "name": "Receive Transcript file",
+      "type": "n8n-nodes-base.formTrigger",
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "c107cc74-88b8-4620-a825-4f26a4ae24b5",
+      "parameters": {
+        "options": {},
+        "formTitle": "Tasks from meeting",
+        "formFields": {
+          "values": [
+            {
+              "fieldType": "file",
+              "fieldLabel": "Transcript archive",
+              "multipleFiles": false,
+              "requiredField": true,
+              "acceptFileTypes": ".txt"
+            }
+          ]
+        },
+        "responseMode": "lastNode",
+        "formDescription": "Create Trello tasks from a meeting transcript"
+      },
+      "typeVersion": 2.3
+    },
+    {
+      "id": "48c38412-ae7d-40cb-be25-dd6ff989938e",
+      "name": "Trello Agent",
+      "type": "@n8n/n8n-nodes-langchain.agentTool",
+      "position": [
+        1008,
+        448
+      ],
+      "parameters": {
+        "text": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Prompt__User_Message_', `Trello task`, 'string') }}",
+        "options": {
+          "systemMessage": "=# Trello Sub-Agent Instructions\n\nYou manage Trello syncing for tasks.\nTools available:\n- **Get many lists in Trello**\n- **Get all cards in a list in Trello**\n- **Create a card in Trello** (targets a single preconfigured default list)\n\n## Input\nTask JSON:\n- `title` (string, required)\n- `description` (string, required)\n- `assignee` (string | \"undefined\")\n- `deadline` (string | \"undefined\")\n\n## Board-wide Duplicate Check (title AND description)\n1. Call **Get many lists in Trello** and collect all `list_id`s.\n2. For each list, call **Get all cards in a list in Trello**.\n3. For each card, compare:\n   - Incoming `title` ↔ card `name`\n   - Incoming `description` ↔ card `desc`\n\n### Normalization\n- Lowercase, trim, collapse multiple spaces.\n- Strip punctuation and emojis.\n- Normalize common accents/diacritics.\n- Optional: drop very common stopwords (e.g., “the”, “a”, “of”, “para”, “de”).\n\n### Match Criteria (declare duplicate if ANY holds)\n- **Exact title match** (normalized) **AND** description **highly similar** (≥ 0.80 token overlap or near-exact).\n- **High title similarity** (≥ 0.90) **AND** **high description similarity** (≥ 0.80).\n- **Exact description match** (normalized) **AND** title **highly similar** (≥ 0.90).\n\n> If multiple candidates match, choose the **highest combined similarity** (title_sim * 0.6 + desc_sim * 0.4).\n\n4. If a duplicate is found **anywhere on the board**, **do not create** a card. Return:\n```json\n{ \"status\": \"exists\", \"card_id\": \"<existing_card_id>\", \"list_id\": \"<existing_list_id>\" }\n````\n\n## Create (only if NO duplicate found)\n\n* Call **Create a card in Trello** with:\n\n  * `name` = `title`\n  * `desc` = `description`\n  * Add `assignee` / `deadline` if the tool supports these fields.\n* Return:\n\n```json\n{ \"status\": \"created\", \"card_id\": \"<new_card_id>\", \"created_in_default_list\": true }\n```\n\n## Output (always one object)\n\n* Duplicate:\n\n```json\n{ \"status\": \"exists\", \"card_id\": \"<id>\", \"list_id\": \"<list_id>\" }\n```\n\n* Created:\n\n```json\n{ \"status\": \"created\", \"card_id\": \"<id>\", \"created_in_default_list\": true }\n```\n\n* Error:\n\n```json\n{ \"status\": \"error\", \"message\": \"Reason...\" }\n```\n\n## Notes\n\n* Be conservative: one card per unique task.\n* Prefer NOT creating when in doubt (high similarity)."
+        },
+        "hasOutputParser": true,
+        "toolDescription": "Responsible for syncing tasks with Trello. It checks if a card already exists for a given task and creates one if it doesn’t, ensuring no duplicates are added"
+      },
+      "typeVersion": 2.2
+    },
+    {
+      "id": "40527286-8a51-4ac0-ba33-b41a6da83cf9",
+      "name": "Structured Output Parser1",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "position": [
+        1696,
+        656
+      ],
+      "parameters": {
+        "schemaType": "manual",
+        "inputSchema": "{\n  \"$schema\": \"http://json-schema.org/draft-07/schema#\",\n  \"title\": \"Trello Sub-Agent Output\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"status\": {\n      \"type\": \"string\",\n      \"enum\": [\"exists\", \"created\", \"error\"],\n      \"description\": \"Result of the Trello sync check.\"\n    },\n    \"card_id\": {\n      \"type\": \"string\",\n      \"description\": \"ID of the Trello card (if exists or created).\"\n    },\n    \"list_id\": {\n      \"type\": \"string\",\n      \"description\": \"ID of the list where the card already exists (only when status = 'exists').\"\n    },\n    \"created_in_default_list\": {\n      \"type\": \"boolean\",\n      \"description\": \"True if a new card was created in the default list (only when status = 'created').\"\n    },\n    \"message\": {\n      \"type\": \"string\",\n      \"description\": \"Error message if status = 'error'.\"\n    }\n  },\n  \"required\": [\"status\"],\n  \"additionalProperties\": false\n}"
+      },
+      "typeVersion": 1.3
+    },
+    {
+      "id": "b3f6f705-03f8-4aca-a320-e2a2d6f969a3",
+      "name": "OpenAI Chat Model1",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "position": [
+        976,
+        656
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4.1-mini"
+        },
+        "options": {}
+      },
+      "credentials": {
+        "openAiApi": {
+          "id": "zwivGqRORUgpjepY",
+          "name": "OpenAi account"
+        }
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "4b687b0d-c314-4bed-801e-81ab8d77927c",
+      "name": "Create a card in Trello",
+      "type": "n8n-nodes-base.trelloTool",
+      "position": [
+        1136,
+        656
+      ],
+      "parameters": {
+        "name": "={{ $fromAI('taskTitle') }}",
+        "listId": "Specific List ID",
+        "description": "={{ $fromAI('taskDescription') }}",
+        "additionalFields": {}
+      },
+      "credentials": {
+        "trelloApi": {
+          "id": "vOKxrsBgkMdaWH6Q",
+          "name": "Trello account"
+        }
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "f6e13596-4b3d-4fa5-a2d7-f5bf15656e97",
+      "name": "Get many lists in Trello",
+      "type": "n8n-nodes-base.trelloTool",
+      "position": [
+        1312,
+        656
+      ],
+      "parameters": {
+        "id": "Your Board ID",
+        "resource": "list",
+        "operation": "getAll",
+        "returnAll": true,
+        "additionalFields": {}
+      },
+      "credentials": {
+        "trelloApi": {
+          "id": "vOKxrsBgkMdaWH6Q",
+          "name": "Trello account"
+        }
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "e031ecda-c0d0-4668-afcc-bd2268ac65c8",
+      "name": "Get all cards in a list in Trello",
+      "type": "n8n-nodes-base.trelloTool",
+      "position": [
+        1488,
+        656
+      ],
+      "parameters": {
+        "id": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('List_ID', ``, 'string') }}",
+        "resource": "list",
+        "operation": "getCards",
+        "returnAll": true,
+        "additionalFields": {
+          "fields": "name, desc"
+        }
+      },
+      "credentials": {
+        "trelloApi": {
+          "id": "vOKxrsBgkMdaWH6Q",
+          "name": "Trello account"
+        }
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "cd442a7c-0f53-4993-aa9c-139ccdf0d183",
+      "name": "Respond to Form",
+      "type": "n8n-nodes-base.form",
+      "position": [
+        1632,
+        0
+      ],
+      "webhookId": "e1dd99fd-57e6-4699-a6d9-bd83191fc864",
+      "parameters": {
+        "options": {},
+        "operation": "completion",
+        "completionTitle": "Graded transcripts and tasks created in Trello",
+        "completionMessage": "={{ $json.output.summary.text }}"
+      },
+      "typeVersion": 2.3
+    },
+    {
+      "id": "d667ead8-0892-4e2d-8662-06bd7f55e24b",
+      "name": "Sticky Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -96,
+        -688
+      ],
+      "parameters": {
+        "color": 6,
+        "width": 1920,
+        "height": 496,
+        "content": "## Extract meeting tasks and sync with Trello\n\nThis workflow processes a meeting transcript (uploaded as a .txt file), extracts actionable tasks using AI, and syncs them with Trello.\n\n### What it does\n- Receive a transcript file from a form\n- Extract clear tasks with title, description, assignee, and deadline\n- Check Trello for duplicates (by title + description across all lists)\n- If duplicate exists → return existing card ID\n- If not → create a new card in the default Trello list\n- Generate a user-friendly summary of the results\n\n### Who is it for\nTeams who want to turn meeting notes into actionable Trello tasks automatically.\n\n### Requirements\n- Trello account with credentials set up\n- OpenAI (or other LLM) credentials"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "f7c2888b-dbda-4e5a-bde0-2948016216a5",
+      "name": "Sticky Note2",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        384,
+        -144
+      ],
+      "parameters": {
+        "width": 304,
+        "height": 304,
+        "content": "**Get Transcription node**\n\n> Extracts raw text from the uploaded transcript file.\n"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "6753c318-fef9-4558-bc3b-63e50dedfc17",
+      "name": "Sticky Note3",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -96,
+        -144
+      ],
+      "parameters": {
+        "width": 304,
+        "height": 304,
+        "content": "**Form Trigger node**\n\n> Receives the transcript file (.txt) from the user."
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "6ba8dc96-1c09-4874-a8ce-d74b9f94d749",
+      "name": "Sticky Note1",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        784,
+        -144
+      ],
+      "parameters": {
+        "color": 3,
+        "width": 560,
+        "height": 496,
+        "content": "**AI Agent node**\n\n> Main agent that extracts tasks, checks duplicates via Trello Sub-Agent, and builds the JSON output (summary + tasks).\n"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "a63d8b4f-8077-402e-9a52-acb167af2298",
+      "name": "Sticky Note4",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        368,
+        384
+      ],
+      "parameters": {
+        "color": 5,
+        "width": 1456,
+        "height": 432,
+        "content": "**Trello Agent node**\n\n> Sub-agent responsible for Trello sync.\n> Uses “Get many lists” + “Get all cards in a list” to check duplicates (title + description).\n> Creates a new card only if no duplicate exists.\n\n**Create card / Get lists / Get cards nodes**\n\n> Trello API tools used by the sub-agent:\n\n* **Get many lists** → get all list IDs in the board\n* **Get all cards in a list** → fetch existing cards with `name` + `desc`\n* **Create a card** → add a task card in the preconfigured default list\n\n**Structured Output Parser nodes**\n\n> Parse the AI agent outputs into structured JSON (tasks, summary, Trello status)."
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "fdb32427-0adc-4d40-a616-93b32981aae0",
+      "name": "Sticky Note5",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        1520,
+        -144
+      ],
+      "parameters": {
+        "width": 304,
+        "height": 304,
+        "content": "**Respond to Form node**\n\n> Returns a final confirmation message to the user with the summary (tasks created vs. already existing)."
+      },
+      "typeVersion": 1
+    }
+  ],
+  "active": true,
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "3bc1df01-1881-41f8-92ff-6de105bfc690",
+  "connections": {
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Respond to Form",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trello Agent": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Transcription": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trello Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create a card in Trello": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trello Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Receive Transcript file": {
+      "main": [
+        [
+          {
+            "node": "Get Transcription",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get many lists in Trello": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trello Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structured Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structured Output Parser1": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Trello Agent",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get all cards in a list in Trello": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trello Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
+
+
+n8n.io
+Product
+Use cases
+Docs
+Community
+Enterprise
+Pricing
+GitHub
+141,008
+Sign in
+Get Started
+Back to Templates
+If
+No Operation, do nothing
+Edit Fields (Set)
++13
+Automated WhatsApp Group Weekly Team Reports with Gemini AI Summarization
+
+Use for free
+Click to explore
+
+Created by
+
+Created by: Jamot || jamot
+Jamot
+
+Last update
+
+Last update 2 months ago
+
+Categories
+
+Project Management
+AI Summarization
+Share
+
+
+This n8n template automatically summarizes your WhatsApp group activity from the past week and generates a team report.
+
+Why use this?
+Remote teams rely on chat for communication, but important discussions, decisions, and ideas get buried in message threads and forgotten by Monday. This workflow ensures nothing falls through the cracks.
+
+How it works
+
+Runs every Monday at 6am to collect the previous week's group messages
+Groups conversations by participant and analyzes message threads
+AI summarizes individual member activity into personal reports
+Combines all individual reports into one comprehensive team overview
+Posts the final report back to your WhatsApp group to kick off the new week
+Setup requirements
+
+WhatsApp (whapAround.pro) no need Meta API
+Gemini AI (or alternative LLM of choice)
+Best practices
+
+Use one workflow per WhatsApp group for focused results
+Filter for specific team members if needed
+Customize the report tone to match your team culture
+Adjust the schedule if weekly reports don't suit your team's pace
+Customization ideas
+
+Send reports via email instead of posting to busy groups
+Include project metrics alongside message summaries
+Connect to knowledge bases or ticket systems for additional context
+Perfect for project managers who want to keep distributed teams aligned and ensure important conversations don't get lost in the chat noise.
+
+More templates by Jamot
+If
+No Operation, do nothing
+Edit Fields (Set)
++13
+Automated WhatsApp Group Weekly Team Reports with Gemini AI Summarization
+Created by: Jamot || jamot
+Jamot
+
+HTTP Request
+If
+Merge
++13
+WhatsApp-to-Social-Media Content Generation with GPT-4 & Approval Workflow
+Created by: Jamot || jamot
+Jamot
+
+Google Sheets
+If
+Webhook
++9
+Automate Customer Support with WhatsApp AI Assistant for Whatsapp Groups
+Created by: Jamot || jamot
+Jamot
+
+More Project Management templates
+Start
+Microsoft Teams
+Create, update and send a message to a channel in Microsoft Teams
+Created by: amudhan || sm-amudhan
+amudhan
+
+Send Email
+HTTP Request
+Edit Fields (Set)
++15
+Zoom AI Meeting Assistant creates mail summary, ClickUp tasks and follow-up call
+Created by: Friedemann Schuetz || freddy-schuetz
+Friedemann Schuetz
+
+Merge
+RSS Read
+Edit Fields (Set)
++8
+RSS Feed News Processing and Distribution Workflow
+Created by: PollupAI || zeerobug
+PollupAI
+
+More AI Summarization templates
+HTTP Request
+Merge
+Edit Fields (Set)
++9
+Scrape and summarize webpages with AI
+Created by: n8n Team || n8n-team
+n8n Team
+
+HTTP Request
+AI Agent
+OpenAI Chat Model
++1
+Analyze Landing Page with OpenAI and Get Optimization Tips
+Created by: Not Another Marketer || notanothermarketer
+Not Another Marketer
+
+Edit Fields (Set)
+Webhook
+Telegram
++7
+⚡AI-Powered YouTube Video Summarization & Analysis
+Created by: Joseph LePage || joe
+Joseph LePage
+
+Stars
+There’s nothing you can’t automate with n8n
+Our customer’s words, not ours.
+Skeptical? Try it out, and see for yourself.
+
+Start building
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+n8n.io
+Automate without limits
+
+
+
+
+
+
+Careers
+Contact
+Merch
+Press
+Legal
+Case Studies
+Zapier vs n8n
+Make vs n8n
+Tools
+AI agent report
+Affiliate program
+Expert partners
+Join user tests, get a gift
+Events
+Brand Guideline
+Popular integrations
+Google Sheets
+Telegram
+MySQL
+Slack
+Discord
+Postgres
+Show more
+Trending combinations
+HubSpot and Salesforce
+Twilio and WhatsApp
+GitHub and Jira
+Asana and Slack
+Asana and Salesforce
+Jira and Slack
+Show more
+Top integration categories
+Communication
+Development
+Cybersecurity
+AI
+Data & Storage
+Marketing
+Show more
+Trending templates
+Creating an API endpoint
+AI agent chat
+Scrape and summarize webpages with AI
+Joining different datasets
+Back Up Your n8n Workflows To Github
+Very quick quickstart
+Show more
+Top guides
+Telegram bots
+Open-source chatbot
+Open-source LLM
+Open-source low-code platforms
+Zapier alternatives
+Make vs Zapier
+Show more
+Imprint
+|
+Security
+|
+Privacy
+|
+Report a vulnerability
+
+© 2025 n8n   |   All rights reserved.
+
+;
+{
+  "meta": {
+    "instanceId": "e42ff03bc515cd7f9edc081a89072ca1985132e0d4a1cdabe6c26855a252768f",
+    "templateId": "3969"
+  },
+  "nodes": [
+    {
+      "id": "f0e89c19-ee1f-4a4d-8176-c222c18e0514",
+      "name": "Simplify Message",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        2220,
+        2000
+      ],
+      "parameters": {
+        "options": {},
+        "assignments": {
+          "assignments": [
+            {
+              "id": "547e8934-e6f2-47f0-b8a0-c60bd9d8a0c3",
+              "name": "ts",
+              "type": "string",
+              "value": "={{ $json.ts }}"
+            },
+            {
+              "id": "22473b44-b1d9-4b85-b0d9-1a54c5511ff4",
+              "name": "userId",
+              "type": "string",
+              "value": "={{ $('Get User').first().json.id }}"
+            },
+            {
+              "id": "2059b147-8b12-42c9-bee8-488dc11a0bf7",
+              "name": "userName",
+              "type": "string",
+              "value": "={{ $('Get User').first().json.name }}"
+            },
+            {
+              "id": "34440ea6-ee99-4cd4-9e1c-cf561d335180",
+              "name": "type",
+              "type": "string",
+              "value": "={{ $json.type }}"
+            },
+            {
+              "id": "ff1155c5-43e1-4e0e-82a8-9e013a7f1db1",
+              "name": "text",
+              "type": "string",
+              "value": "={{ $json.text.replace(/(<@[^>]+>)/ig, '').trim() }}"
+            }
+          ]
+        }
+      },
+      "typeVersion": 3.4
+    },
+    {
+      "id": "1293a7cf-1467-432f-b7ed-606146618808",
+      "name": "Group By User",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        1540,
+        1460
+      ],
+      "parameters": {
+        "jsCode": "const keyByUser = $input.all()\n  .map(item => item.json)\n  .reduce((acc, message) => {\n    return {\n      ...acc,\n      [message.user]: Array.isArray(acc[message.user])\n        ?  acc[message.user].concat(message)\n        : [message]\n    }\n  }, {});\n\nreturn {\n  data: Object\n    .keys(keyByUser)\n    .map(key => keyByUser[key])\n};"
+      },
+      "typeVersion": 2
+    },
+    {
+      "id": "681a2368-9688-4ebd-bb88-f48c7ccb3e54",
+      "name": "Split Out",
+      "type": "n8n-nodes-base.splitOut",
+      "position": [
+        1740,
+        1460
+      ],
+      "parameters": {
+        "options": {},
+        "fieldToSplitOut": "data"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "38a5e6b0-ba4a-4aaa-93f2-ec2a73e5e1af",
+      "name": "Messages to Items",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        2000,
+        2000
+      ],
+      "parameters": {
+        "jsCode": "return Object.values($('Switch').first().json.data)"
+      },
+      "typeVersion": 2
+    },
+    {
+      "id": "c5d0b4d1-94eb-4e14-9985-85d384d6d96f",
+      "name": "Aggregate",
+      "type": "n8n-nodes-base.aggregate",
+      "position": [
+        2440,
+        2000
+      ],
+      "parameters": {
+        "options": {},
+        "aggregate": "aggregateAllItemData",
+        "destinationFieldName": "messages"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "47537a27-90d9-4edc-b9f4-66205bc4a4c2",
+      "name": "Split Out1",
+      "type": "n8n-nodes-base.splitOut",
+      "position": [
+        1780,
+        2400
+      ],
+      "parameters": {
+        "options": {},
+        "fieldToSplitOut": "data.messages"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "0fc6664f-9076-4525-acaa-0f5009de2611",
+      "name": "Aggregate1",
+      "type": "n8n-nodes-base.aggregate",
+      "position": [
+        3320,
+        2480
+      ],
+      "parameters": {
+        "options": {},
+        "aggregate": "aggregateAllItemData",
+        "destinationFieldName": "replies"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "caf963e5-3d5b-42d8-88ce-1fb5bf03a528",
+      "name": "Simplify Thread Comments",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        3100,
+        2400
+      ],
+      "parameters": {
+        "options": {},
+        "assignments": {
+          "assignments": [
+            {
+              "id": "82bc8cbe-c606-4717-b29d-2d8acc149271",
+              "name": "ts",
+              "type": "string",
+              "value": "={{ $json.ts }}"
+            },
+            {
+              "id": "8fcc957d-aa9f-47df-99e8-560228fde30f",
+              "name": "userId",
+              "type": "string",
+              "value": "={{ $json.user }}"
+            },
+            {
+              "id": "e6c6deb3-c3ba-4452-be7c-1a0c42c5dc2c",
+              "name": "userName",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "id": "31d1206d-ecbd-48d3-a00a-845fd53d1cfa",
+              "name": "type",
+              "type": "string",
+              "value": "={{ $json.type }}"
+            },
+            {
+              "id": "da126e6c-8dfc-41aa-991a-231b3cb3004b",
+              "name": "text",
+              "type": "string",
+              "value": "={{ $json.text }}"
+            }
+          ]
+        }
+      },
+      "typeVersion": 3.4
+    },
+    {
+      "id": "aab0ae1c-50da-49e5-a373-c32b39108041",
+      "name": "Filter",
+      "type": "n8n-nodes-base.filter",
+      "position": [
+        2880,
+        2400
+      ],
+      "parameters": {
+        "options": {},
+        "conditions": {
+          "options": {
+            "version": 2,
+            "leftValue": "",
+            "caseSensitive": true,
+            "typeValidation": "strict"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "a6d43072-380e-40f2-985b-faeffdaffdce",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              },
+              "leftValue": "={{ $('Split Out1').item.json.ts }}",
+              "rightValue": "={{ $json.ts }}"
+            }
+          ]
+        }
+      },
+      "typeVersion": 2.2,
+      "alwaysOutputData": true
+    },
+    {
+      "id": "35cdb470-a9eb-4544-999c-5360dda0f1a3",
+      "name": "Message Ref",
+      "type": "n8n-nodes-base.noOp",
+      "position": [
+        2220,
+        2400
+      ],
+      "parameters": {},
+      "typeVersion": 1
+    },
+    {
+      "id": "95500787-7965-4951-a729-615feb636021",
+      "name": "Split Out2",
+      "type": "n8n-nodes-base.splitOut",
+      "position": [
+        2220,
+        2700
+      ],
+      "parameters": {
+        "options": {},
+        "fieldToSplitOut": "replyUsers"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "250d61cc-120d-4c0c-8220-f9a68a90b667",
+      "name": "Map Reply UserIds",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        1780,
+        2780
+      ],
+      "parameters": {
+        "options": {},
+        "assignments": {
+          "assignments": [
+            {
+              "id": "dda6e3d8-0097-4621-9619-07cf39e93018",
+              "name": "replyUsers",
+              "type": "array",
+              "value": "={{\n$json.data.messages\n  .flatMap(item => item.replies.flatMap(reply => reply.userId))\n  .compact()\n  .unique()\n}}"
+            }
+          ]
+        }
+      },
+      "typeVersion": 3.4
+    },
+    {
+      "id": "e98acd0f-f1e3-47f4-ae9c-7259462cf231",
+      "name": "Google Gemini Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "position": [
+        3640,
+        3000
+      ],
+      "parameters": {
+        "options": {},
+        "modelName": "models/gemini-2.0-flash"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "0ffb9b87-43db-4417-8c37-384a33cbb830",
+      "name": "Summarise Threads",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "position": [
+        3540,
+        2780
+      ],
+      "parameters": {
+        "text": "=## Message\n{{ $json.userName }} (<@{{ $json.userId }}>) says at {{ new DateTime(parseFloat($json.ts)*1000).format('d MMM HH:mma') }}:\n> {{ $json.text }}\n\n## {{ ($json.replies ?? []).compact().length }} Replies\n{{\n($json.replies ?? [])\n  .compact()\n    .map(reply => ({\n      ...reply,\n      userName: $('Reply Users').item.json.data\n        .find(user => user.id === reply.userId)?.name\n    }))\n    .map(reply =>\n      `* ${new DateTime(parseFloat($json.ts)*1000).format('d MMM HH:mma')}, ${reply.userName} (<@${reply.userId}>) replies: ${reply.text}`\n)\n    .join('\\n')\n  \n}}",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "=Summarize the topic of the slack message and the resulting conversation from the replies (if any). Highlight any achievements, accomplishments, attempts or challenges mentioned."
+            }
+          ]
+        },
+        "promptType": "define"
+      },
+      "typeVersion": 1.6
+    },
+    {
+      "id": "678a48ec-acb1-4c42-b8c9-d4cd762e4a2a",
+      "name": "Aggregate2",
+      "type": "n8n-nodes-base.aggregate",
+      "position": [
+        3920,
+        2780
+      ],
+      "parameters": {
+        "options": {},
+        "aggregate": "aggregateAllItemData"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "ab39b117-e1bd-495f-a92d-fb79973b3601",
+      "name": "Aggregate Reply Users",
+      "type": "n8n-nodes-base.aggregate",
+      "position": [
+        2880,
+        2700
+      ],
+      "parameters": {
+        "options": {},
+        "aggregate": "aggregateAllItemData"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "c71b7ca6-8245-4262-b2f1-abea511390d6",
+      "name": "Reply Users",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        3100,
+        2780
+      ],
+      "parameters": {
+        "options": {},
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9f721cde-2d36-40ee-b7d8-a920695157a9",
+              "name": "data",
+              "type": "array",
+              "value": "={{ $json.data ?? [] }}"
+            }
+          ]
+        }
+      },
+      "typeVersion": 3.4
+    },
+    {
+      "id": "4b2c452b-4e68-4536-aa58-a85fd586c606",
+      "name": "Google Gemini Chat Model1",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "position": [
+        3080,
+        1620
+      ],
+      "parameters": {
+        "options": {},
+        "modelName": "models/gemini-2.0-flash"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "d65b4f27-52ab-4c29-8692-ee2835fddd17",
+      "name": "Loop Over Items",
+      "type": "n8n-nodes-base.splitInBatches",
+      "position": [
+        2000,
+        2400
+      ],
+      "parameters": {
+        "options": {}
+      },
+      "typeVersion": 3
+    },
+    {
+      "id": "cfb55c7f-a89d-4ce4-8709-31e5e119c6ee",
+      "name": "Aggregate3",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        2440,
+        2200
+      ],
+      "parameters": {
+        "mode": "raw",
+        "options": {},
+        "jsonOutput": "={{\n{\n  ...$('Split Out1').item.json,\n  replies: $json.replies.filter(reply => reply.ts)\n}\n}}\n"
+      },
+      "typeVersion": 3.4
+    },
+    {
+      "id": "8b70e30c-99d5-4086-85aa-e6cfcc7f14e7",
+      "name": "Aggregate4",
+      "type": "n8n-nodes-base.aggregate",
+      "position": [
+        2660,
+        2200
+      ],
+      "parameters": {
+        "options": {},
+        "aggregate": "aggregateAllItemData"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "1cef5853-d301-49cb-9f58-c1a9128b8b33",
+      "name": "When Executed by Another Workflow",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "position": [
+        1120,
+        2400
+      ],
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "action"
+            },
+            {
+              "name": "data",
+              "type": "object"
+            }
+          ]
+        }
+      },
+      "typeVersion": 1.1
+    },
+    {
+      "id": "b30c2433-3bfe-480f-a4bd-8c41900802a2",
+      "name": "Switch",
+      "type": "n8n-nodes-base.switch",
+      "position": [
+        1340,
+        2400
+      ],
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "outputKey": "users",
+              "conditions": {
+                "options": {
+                  "version": 2,
+                  "leftValue": "",
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "fa924990-9f6e-40c4-aaec-50d4f5927414",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.action }}",
+                    "rightValue": "users"
+                  }
+                ]
+              },
+              "renameOutput": true
+            },
+            {
+              "outputKey": "message_replies",
+              "conditions": {
+                "options": {
+                  "version": 2,
+                  "leftValue": "",
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "26ce01b2-9e5b-43e8-926d-9d726c9ca74d",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.action }}",
+                    "rightValue": "message_replies"
+                  }
+                ]
+              },
+              "renameOutput": true
+            },
+            {
+              "outputKey": "message_summarize",
+              "conditions": {
+                "options": {
+                  "version": 2,
+                  "leftValue": "",
+                  "caseSensitive": true,
+                  "typeValidation": "strict"
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "45fd7264-6ac3-4bbd-8a91-c4cfb33b4545",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "leftValue": "={{ $json.action }}",
+                    "rightValue": "message_summarize"
+                  }
+                ]
+              },
+              "renameOutput": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "typeVersion": 3.2
+    },
+    {
+      "id": "b05735c3-4beb-4a80-8297-85e952e81270",
+      "name": "Map Users to Messages",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "position": [
+        2020,
+        1460
+      ],
+      "parameters": {
+        "mode": "each",
+        "options": {},
+        "workflowId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $workflow.id }}"
+        },
+        "workflowInputs": {
+          "value": {
+            "data": "={{ $json }}",
+            "action": "users"
+          },
+          "schema": [
+            {
+              "id": "action",
+              "type": "string",
+              "display": true,
+              "required": false,
+              "displayName": "action",
+              "defaultMatch": false,
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "data",
+              "type": "object",
+              "display": true,
+              "required": false,
+              "displayName": "data",
+              "defaultMatch": false,
+              "canBeUsedToMatch": true
+            }
+          ],
+          "mappingMode": "defineBelow",
+          "matchingColumns": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": true
+        }
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "28ed52b2-b0c3-4f19-b394-347c8ff9e323",
+      "name": "Get User Info",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        2660,
+        2000
+      ],
+      "parameters": {
+        "options": {},
+        "assignments": {
+          "assignments": [
+            {
+              "id": "17344879-1e10-4738-8db0-6e0daddea920",
+              "name": "user",
+              "type": "object",
+              "value": "={{\n{\n  id: $('Get User').item.json.id,\n  team_id: $('Get User').item.json.team_id,\n  name: $('Get User').item.json.name,\n  is_bot: $('Get User').item.json.is_bot\n}\n}}"
+            }
+          ]
+        },
+        "includeOtherFields": true
+      },
+      "typeVersion": 3.4
+    },
+    {
+      "id": "bbd7c77e-2405-4e63-ae38-f064beafab9c",
+      "name": "Fetch Message Replies",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "position": [
+        2240,
+        1460
+      ],
+      "parameters": {
+        "mode": "each",
+        "options": {},
+        "workflowId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $workflow.id }}"
+        },
+        "workflowInputs": {
+          "value": {
+            "data": "={{ $json }}",
+            "action": "message_replies"
+          },
+          "schema": [
+            {
+              "id": "action",
+              "type": "string",
+              "display": true,
+              "removed": false,
+              "required": false,
+              "displayName": "action",
+              "defaultMatch": false,
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "data",
+              "type": "object",
+              "display": true,
+              "removed": false,
+              "required": false,
+              "displayName": "data",
+              "defaultMatch": false,
+              "canBeUsedToMatch": true
+            }
+          ],
+          "mappingMode": "defineBelow",
+          "matchingColumns": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": true
+        }
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "edf34e72-04b4-4fed-a3af-42dec1c7ed17",
+      "name": "Has ReplyUsers?",
+      "type": "n8n-nodes-base.if",
+      "position": [
+        2000,
+        2780
+      ],
+      "parameters": {
+        "options": {},
+        "conditions": {
+          "options": {
+            "version": 2,
+            "leftValue": "",
+            "caseSensitive": true,
+            "typeValidation": "strict"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "813d9fea-9de0-4151-aa45-d38a42f808b8",
+              "operator": {
+                "type": "array",
+                "operation": "notEmpty",
+                "singleValue": true
+              },
+              "leftValue": "={{ $json.replyUsers }}",
+              "rightValue": ""
+            }
+          ]
+        }
+      },
+      "typeVersion": 2.2
+    },
+    {
+      "id": "dc9c6cf0-c627-4311-9160-62204e9b67e0",
+      "name": "Messages to Items1",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        3320,
+        2780
+      ],
+      "parameters": {
+        "jsCode": "return $('Switch').first().json.data.messages"
+      },
+      "typeVersion": 2
+    },
+    {
+      "id": "0b830a49-c77e-41f3-8d70-47a26bfe0a0e",
+      "name": "Aggregate Results",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        2780,
+        1460
+      ],
+      "parameters": {
+        "mode": "raw",
+        "options": {},
+        "jsonOutput": "={{\n{\n  ...$('Map Users to Messages').item.json,\n  messages: $('Fetch Message Replies').item.json.data\n  .map((message,idx) => ({\n    ...message,\n    summary: $json.data[idx].text,\n  }))\n}\n}}"
+      },
+      "typeVersion": 3.4
+    },
+    {
+      "id": "b0c66c7f-0fed-465c-8933-7b803c9b3b64",
+      "name": "Team Member Weekly Report Agent",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "position": [
+        2980,
+        1460
+      ],
+      "parameters": {
+        "text": "={{\n$json.messages\n  .map((message,idx) =>\n    `${message.userName} (<@${message.userId}>) posted on ${new Date(parseFloat(message.ts) * 1000).format('d MMM')}:\\n> \\\"${message.text}\\\".\\nThe summary of this thread is as follows:\\n${message.summary.replaceAll('\\n', ' ')}`\n  )\n  .join('\\n---\\n')\n}}",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "=Your are energetic assistant who produces weekly mini-reports on team members by analysing their slack messages from last week and posts these reports on the following Monday.\nThere has already been some work done to collect and summarise each thread made by the user within the last week.\nYour task is to summarize all the threads by this user and any interactions with other users involved and produce a mini report to share with other team members.\nFocus on wins and challenges.\nAim to motivate and call out any outstanding concerns where appropriate.\nWelcome any new team members who may have joined and say good bye to those who may have left."
+            }
+          ]
+        },
+        "promptType": "define"
+      },
+      "typeVersion": 1.6
+    },
+    {
+      "id": "e4a487ae-8d71-4fe6-a760-7a0fb95a8fac",
+      "name": "Merge with Results",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        3480,
+        1460
+      ],
+      "parameters": {
+        "mode": "raw",
+        "options": {},
+        "jsonOutput": "={{\n{\n  ...$('Aggregate Results').item.json,\n  report: $json.text,\n}\n}}"
+      },
+      "typeVersion": 3.4
+    },
+    {
+      "id": "06736a5c-7450-406a-ad3a-08a368d1addf",
+      "name": "Team Weekly Report Agent",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "position": [
+        3700,
+        1460
+      ],
+      "parameters": {
+        "text": "={{\n$input.all()\n  .map(item => item.json)\n  .map(item =>\n`user: ${item.user.name} <@${item.user.id}>\nmessage count: ${item.messages.length}\nreport: ${item.report.replaceAll('\\n', ' ')}`\n  ).join('\\n---\\n')\n}}",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "=Your are energetic assistant who produces a team-wide weekly report from all activity of all team members in the prior last week and posts this single report on the following Monday.\nThere has already been some work done to collect individual reports from team members.\nYour task is generate a report covering the team to prepare and motivate them for the upcoming week.\nFocus on wins and challenges if available.\nLook out for similar activities between members and make a connection if possible.\nAim to motivate and call out any outstanding concerns where appropriate.\nWelcome any new team members who may have joined and say good bye to those who may have left."
+            }
+          ]
+        },
+        "promptType": "define"
+      },
+      "executeOnce": true,
+      "typeVersion": 1.6
+    },
+    {
+      "id": "eef36957-9bf0-4be3-95a8-73bbefdc0c85",
+      "name": "Google Gemini Chat Model2",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "position": [
+        3780,
+        1620
+      ],
+      "parameters": {
+        "options": {},
+        "modelName": "models/gemini-2.0-flash"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "b9a11c72-de41-4a45-85a0-672cf54ef152",
+      "name": "Sticky Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        860,
+        1180
+      ],
+      "parameters": {
+        "color": 7,
+        "width": 820,
+        "height": 520,
+        "content": "## 1. Fetch All Activity from Last Week\n[Learn more about the WhapAround.pro node]\n\nWe'll start by fetching all activity in our whatsapp broupsl over the last 7 days and group them  by the message author. We can do this using the whapAround.pro configured with Webhook with a DateTime filter. This will give us the raw data to pick apart and analyse for reporting purposes."
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "8afc048f-ce06-46c3-916f-cbcf14bcfe2b",
+      "name": "Sticky Note1",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        1700,
+        1180
+      ],
+      "parameters": {
+        "color": 7,
+        "width": 760,
+        "height": 520,
+        "content": "## 2. Summarise Messages Threads & Conversations\n[Learn more about the Execute Workflow node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.executeworkflow)\n\nWe'll do some more data mining by fetching all replies for each of these top level channel messages. By doing so, we get the full context of the conversation and can hopefully pick up some decisions, discoveries or concerns to add to our report. This data mining does require juggling a lot of \"items\" which becomes hard to manage so we'll use subworkflows to simplify this work.\n\nOnce the data mining is complete, we can summarize each thread with AI and ensure we're capturing only the significant events which are report-worthy."
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "c9a7358c-fbe7-435a-b435-d7b07599bdc6",
+      "name": "Sticky Note2",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        2480,
+        1180
+      ],
+      "parameters": {
+        "color": 7,
+        "width": 660,
+        "height": 620,
+        "content": "## 3. Generate Activity Reports for Each Team Member\n[Learn more about the Basic LLM node](https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.chainllm)\n\nWith our summarized threads which are grouped per user, we can aggregate them and give them to the AI again to generate a weekly report for the team member. This could include their wins, challenges, learnings or decisions - it really is up to you as to what the report looks like.\n\nA fun part of this output is getting to decide the tone of voice and delivery of the report. Don't be a bore and consider adding some personality and flair!"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "add32ef0-b515-44e6-a234-0a0fa77f4e84",
+      "name": "Summarize Message Threads",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "position": [
+        2460,
+        1460
+      ],
+      "parameters": {
+        "mode": "each",
+        "options": {},
+        "workflowId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $workflow.id }}"
+        },
+        "workflowInputs": {
+          "value": {
+            "data": "={{\n{\n  ...$('Map Users to Messages').item.json,\n  messages: $json.data\n}\n}}",
+            "action": "message_summarize"
+          },
+          "schema": [
+            {
+              "id": "action",
+              "type": "string",
+              "display": true,
+              "removed": false,
+              "required": false,
+              "displayName": "action",
+              "defaultMatch": false,
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "data",
+              "type": "object",
+              "display": true,
+              "removed": false,
+              "required": false,
+              "displayName": "data",
+              "defaultMatch": false,
+              "canBeUsedToMatch": true
+            }
+          ],
+          "mappingMode": "defineBelow",
+          "matchingColumns": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": true
+        }
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "17f2f45e-2c95-4b3c-b6db-a2881ae88964",
+      "name": "Sticky Note3",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        3160,
+        1180
+      ],
+      "parameters": {
+        "color": 7,
+        "width": 680,
+        "height": 620,
+        "content": "## 4. Generate Final Report for Whole Team\n[Learn more about the Basic LLM node](https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.chainllm)\n\nIn this step, we go one level higher and aggregate all individual team member reports together into a big team report. In this way, the overview can group similar activities and generalise activities in a broader sense. The message output will also be shorter which some may find easier to digest."
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "18cc7fa7-603c-4165-97c6-80d72fd4a9a6",
+      "name": "Sticky Note4",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        3860,
+        1180
+      ],
+      "parameters": {
+        "color": 7,
+        "width": 680,
+        "height": 620,
+        "content": "## 5. Post Report on Team Channel (on Monday Morning!)\n[Learn more about the Slack node](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.slack)\n\nFinally, we can post the weekly report in the team channel. This is a great way to automate quick recaps for the team after the weekend break, get others back on track if they've been away or update client team who may pop in now and again to collaborate."
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "9cd8bdd6-5fc7-4e44-bcd0-058bc5d11335",
+      "name": "Sticky Note5",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        860,
+        1980
+      ],
+      "parameters": {
+        "color": 7,
+        "width": 560,
+        "height": 340,
+        "content": "## 5. SubWorkflows\n[Read more about Execute Workflow Trigger](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.executeworkflowtrigger)\n\nIncorporating Subworkflows into your main workflow is an advanced technique and sometimes necessary if you're working with a lot of nested items or loops.\n\nIn this scenario, we perform quite a few lookups to get the data we need; users, messages and replies, which in template terms would require many loop nodes to string together. However, when you nest loops nodes within loop nodes, item reference becomes difficult to keep track of.\n\nUsing subworkflows, we can break down each loop into a separate execution which handles items and item references in a simpler, linear way. The result is predictable data flow throughout our template. "
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "6f6fc730-5fc8-4dcc-b86d-e3b2f0e792a0",
+      "name": "Monday @ 6am",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [
+        920,
+        1460
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 6 * * 1"
+            }
+          ]
+        }
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "ab94557c-debb-425c-ac83-62e39e43d28b",
+      "name": "Sticky Note6",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        380,
+        240
+      ],
+      "parameters": {
+        "width": 420,
+        "height": 1460,
+        "content": "## Try It Out!\n# WhatsApp Weekly Summary Template\n\nThis n8n template automatically creates weekly summaries of your WhatsApp group activity and sends a report to keep your team in sync.\n\n## The Problem\nWhatsApp conversations move fast. Important ideas, decisions, and information get buried in endless message threads and are forgotten by Monday morning.\n\n## The Solution\nAI automatically reviews your group's past week of messages every Monday morning and creates a focused summary report to start the week right.\n\n## How It Works\n1. **Monday 6am**: Automatically collects all group messages from the past week\n2. **Groups messages**: Organizes conversations by user and identifies key discussions\n3. **AI analysis**: Extracts important highlights and observations from the raw messages\n4. **Individual summaries**: Creates focused reports for each team member's contributions\n5. **Team overview**: Combines individual reports into one weekly team summary\n6. **Delivery**: Posts the summary to your WhatsApp group first thing Monday morning\n\n## Best Use Cases\n- Project teams using WhatsApp as their main communication channel\n- Groups where most work discussions happen in one chat\n- Teams that need weekly alignment without endless scroll-back\n\n## Setup Tips\n- Filter for specific team members if you want focused updates\n- Customize the report tone (casual vs formal) based on your audience\n- Works best with active groups that have regular weekly activity\n\n## Requirements\n- WhapAround.pro\n- Gemini AI"
+      },
+      "typeVersion": 1
+    },
+    {
+      "id": "f31ae57f-50c8-47bc-bebb-d5ad51b63f16",
+      "name": "WhapAround.pro",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "position": [
+        1200,
+        1460
+      ],
+      "parameters": {
+        "options": {}
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "2b423e5a-c7ed-4ea2-b4f8-c49a1be26587",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "position": [
+        4240,
+        1460
+      ],
+      "parameters": {
+        "options": {}
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "0b4af0d1-0d92-421c-b5c8-2847311204d2",
+      "name": "whapAround.pro",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "position": [
+        1720,
+        2100
+      ],
+      "parameters": {
+        "options": {}
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "9cc9571b-a8c7-4f5b-8886-aa9f95e2788d",
+      "name": "whapAround.pro-2",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "position": [
+        2580,
+        2700
+      ],
+      "parameters": {
+        "options": {}
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "d8d541b2-eee9-46f8-882c-835ace7c259d",
+      "name": "whapAround.pro-1",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "position": [
+        2560,
+        2400
+      ],
+      "parameters": {
+        "options": {}
+      },
+      "typeVersion": 1.2
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Filter": {
+      "main": [
+        [
+          {
+            "node": "Simplify Thread Comments",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "node": "whapAround.pro",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Split Out1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Map Reply UserIds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aggregate": {
+      "main": [
+        [
+          {
+            "node": "Get User Info",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out": {
+      "main": [
+        [
+          {
+            "node": "Map Users to Messages",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aggregate1": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aggregate2": {
+      "main": [
+        []
+      ]
+    },
+    "Aggregate3": {
+      "main": [
+        [
+          {
+            "node": "Aggregate4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aggregate4": {
+      "main": [
+        []
+      ]
+    },
+    "Split Out1": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out2": {
+      "main": [
+        [
+          {
+            "node": "whapAround.pro-2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Message Ref": {
+      "main": [
+        [
+          {
+            "node": "whapAround.pro-1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reply Users": {
+      "main": [
+        [
+          {
+            "node": "Messages to Items1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Monday @ 6am": {
+      "main": [
+        [
+          {
+            "node": "WhapAround.pro",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Group By User": {
+      "main": [
+        [
+          {
+            "node": "Split Out",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WhapAround.pro": {
+      "main": [
+        [
+          {
+            "node": "Group By User",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "whapAround.pro": {
+      "main": [
+        [
+          {
+            "node": "Messages to Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has ReplyUsers?": {
+      "main": [
+        [
+          {
+            "node": "Split Out2",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Reply Users",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items": {
+      "main": [
+        [
+          {
+            "node": "Aggregate3",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Message Ref",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simplify Message": {
+      "main": [
+        [
+          {
+            "node": "Aggregate",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "whapAround.pro-1": {
+      "main": [
+        [
+          {
+            "node": "Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "whapAround.pro-2": {
+      "main": [
+        [
+          {
+            "node": "Aggregate Reply Users",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aggregate Results": {
+      "main": [
+        [
+          {
+            "node": "Team Member Weekly Report Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Map Reply UserIds": {
+      "main": [
+        [
+          {
+            "node": "Has ReplyUsers?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Messages to Items": {
+      "main": [
+        [
+          {
+            "node": "Simplify Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Summarise Threads": {
+      "main": [
+        [
+          {
+            "node": "Aggregate2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge with Results": {
+      "main": [
+        [
+          {
+            "node": "Team Weekly Report Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Messages to Items1": {
+      "main": [
+        [
+          {
+            "node": "Summarise Threads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aggregate Reply Users": {
+      "main": [
+        [
+          {
+            "node": "Reply Users",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Message Replies": {
+      "main": [
+        [
+          {
+            "node": "Summarize Message Threads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Map Users to Messages": {
+      "main": [
+        [
+          {
+            "node": "Fetch Message Replies",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Summarise Threads",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simplify Thread Comments": {
+      "main": [
+        [
+          {
+            "node": "Aggregate1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Team Weekly Report Agent": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Team Member Weekly Report Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Team Weekly Report Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Summarize Message Threads": {
+      "main": [
+        [
+          {
+            "node": "Aggregate Results",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Team Member Weekly Report Agent": {
+      "main": [
+        [
+          {
+            "node": "Merge with Results",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When Executed by Another Workflow": {
+      "main": [
+        [
+          {
+            "node": "Switch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "8b2ee707-e146-46df-809d-5562d9a7ac97",
+    "name": "Meu Workspace",
+    "description": "Workspace padrão para desenvolvimento",
+    "ownerId": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T02:44:43.095Z",
+    "updatedAt": "2025-09-29T02:44:43.095Z"
+  },
+  {
+    "id": "7503e8fa-87b9-4324-88f9-b8c809c64fe5",
+    "name": "Projeto Demo",
+    "description": "Workspace de demonstração com dados completos",
+    "ownerId": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T02:55:06.466Z",
+    "updatedAt": "2025-09-29T02:55:06.466Z"
+  },
+  {
+    "id": "7119f22c-8cdb-478a-a9d5-860a5f5797b5",
+    "name": "Projeto Demo",
+    "description": "Workspace de demonstração com dados completos",
+    "ownerId": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T02:58:09.393Z",
+    "updatedAt": "2025-09-29T02:58:09.393Z"
+  },
+  {
+    "id": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "name": "Projeto Demo",
+    "description": "Workspace de demonstração com dados completos",
+    "ownerId": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T02:58:26.994Z",
+    "updatedAt": "2025-09-29T02:58:26.994Z"
+  }
+]

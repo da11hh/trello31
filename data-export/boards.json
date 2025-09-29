@@ -1,0 +1,35 @@
+[
+  {
+    "id": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "title": "Desenvolvimento de Software",
+    "description": "Board completo para demonstração de funcionalidades",
+    "background": "#026AA7",
+    "theme": null,
+    "workspaceId": "7119f22c-8cdb-478a-a9d5-860a5f5797b5",
+    "createdById": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T02:58:09.491Z",
+    "updatedAt": "2025-09-29T02:58:09.491Z"
+  },
+  {
+    "id": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "title": "Desenvolvimento de Software",
+    "description": "Board completo para demonstração de funcionalidades",
+    "background": "#026AA7",
+    "theme": null,
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "createdById": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T02:58:27.097Z",
+    "updatedAt": "2025-09-29T02:58:27.097Z"
+  },
+  {
+    "id": "258d12aa-e08d-4f8f-b8e0-281d3d2077de",
+    "title": "Test Board Creation",
+    "description": "Testing board creation workflow",
+    "background": null,
+    "theme": null,
+    "workspaceId": "3171e541-ab31-40f2-bcb5-509ba4d68550",
+    "createdById": "550e8400-e29b-41d4-a716-446655440000",
+    "createdAt": "2025-09-29T03:15:26.389Z",
+    "updatedAt": "2025-09-29T03:15:26.389Z"
+  }
+]

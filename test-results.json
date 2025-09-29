@@ -1,0 +1,61 @@
+{
+  "timestamp": "2025-09-29T03:01:39.908Z",
+  "totalTests": 33,
+  "passedTests": 33,
+  "successRate": 100,
+  "results": {
+    "basicFunctionality": {
+      "openCard": true,
+      "editTitle": true,
+      "editDescription": true,
+      "updateCard": true
+    },
+    "labels": {
+      "createLabel": true,
+      "applyLabel": true,
+      "removeLabel": true,
+      "editLabel": true
+    },
+    "members": {
+      "addMember": true,
+      "removeMember": true
+    },
+    "checklists": {
+      "createChecklist": true,
+      "addItem": true,
+      "completeItem": true,
+      "deleteItem": true
+    },
+    "attachments": {
+      "uploadFile": true,
+      "viewFile": true,
+      "downloadFile": true,
+      "deleteFile": true
+    },
+    "comments": {
+      "addComment": true,
+      "viewComments": true
+    },
+    "customFields": {
+      "createTextField": true,
+      "createNumberField": true,
+      "createDateField": true,
+      "createCheckboxField": true,
+      "createDropdownField": true,
+      "setFieldValue": true
+    },
+    "dueDate": {
+      "setDate": true,
+      "updateDate": true,
+      "removeDate": true
+    },
+    "location": {
+      "setLocation": true,
+      "updateLocation": true,
+      "removeLocation": true
+    },
+    "dragDrop": {
+      "moveCard": true
+    }
+  }
+}

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "c866c131-0f00-47c9-ba7d-e1797b585fb8",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Prioridade",
+    "type": "dropdown",
+    "options": [
+      "Alta",
+      "Média",
+      "Baixa"
+    ],
+    "createdAt": "2025-09-29T02:58:09.560Z",
+    "updatedAt": "2025-09-29T02:58:09.560Z"
+  },
+  {
+    "id": "9f98f88c-8cf8-4e21-8ab5-ce7b231f694a",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Estimativa (horas)",
+    "type": "number",
+    "options": null,
+    "createdAt": "2025-09-29T02:58:09.566Z",
+    "updatedAt": "2025-09-29T02:58:09.566Z"
+  },
+  {
+    "id": "30ce8edc-bca6-4a82-bc15-2f8c70a5c11b",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Data de Entrega",
+    "type": "date",
+    "options": null,
+    "createdAt": "2025-09-29T02:58:09.572Z",
+    "updatedAt": "2025-09-29T02:58:09.572Z"
+  },
+  {
+    "id": "6df25504-dc38-4550-9d8c-6735a62aef9f",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Aprovado",
+    "type": "checkbox",
+    "options": null,
+    "createdAt": "2025-09-29T02:58:09.577Z",
+    "updatedAt": "2025-09-29T02:58:09.577Z"
+  },
+  {
+    "id": "7c7e4f7d-3bc2-4096-b6e0-08901d7cc26f",
+    "boardId": "59983337-0938-4c10-b3a5-31e4494bc934",
+    "name": "Observações",
+    "type": "text",
+    "options": null,
+    "createdAt": "2025-09-29T02:58:09.585Z",
+    "updatedAt": "2025-09-29T02:58:09.585Z"
+  },
+  {
+    "id": "4e15ef09-1ccf-4339-9f2b-f34d423eea27",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Prioridade",
+    "type": "dropdown",
+    "options": [
+      "Alta",
+      "Média",
+      "Baixa"
+    ],
+    "createdAt": "2025-09-29T02:58:27.170Z",
+    "updatedAt": "2025-09-29T02:58:27.170Z"
+  },
+  {
+    "id": "f957d847-bad2-45e4-9d7e-ec2baea3c86e",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Estimativa (horas)",
+    "type": "number",
+    "options": null,
+    "createdAt": "2025-09-29T02:58:27.175Z",
+    "updatedAt": "2025-09-29T02:58:27.175Z"
+  },
+  {
+    "id": "c306df75-982e-457a-beb6-abf9fb09550e",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Data de Entrega",
+    "type": "date",
+    "options": null,
+    "createdAt": "2025-09-29T02:58:27.179Z",
+    "updatedAt": "2025-09-29T02:58:27.179Z"
+  },
+  {
+    "id": "ba20990b-6889-4242-940a-d6193ac4ce39",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Aprovado",
+    "type": "checkbox",
+    "options": null,
+    "createdAt": "2025-09-29T02:58:27.185Z",
+    "updatedAt": "2025-09-29T02:58:27.185Z"
+  },
+  {
+    "id": "409ed00e-26c1-47aa-9292-d80184c6853b",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Observações",
+    "type": "text",
+    "options": null,
+    "createdAt": "2025-09-29T02:58:27.190Z",
+    "updatedAt": "2025-09-29T02:58:27.190Z"
+  },
+  {
+    "id": "31544305-523e-40bc-bb33-1e2f9be9ec9e",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo de Teste",
+    "type": "text",
+    "options": null,
+    "createdAt": "2025-09-29T03:00:03.562Z",
+    "updatedAt": "2025-09-29T03:00:03.562Z"
+  },
+  {
+    "id": "41e69154-658d-4228-a9ab-9ed99416533c",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Número",
+    "type": "number",
+    "options": null,
+    "createdAt": "2025-09-29T03:00:03.578Z",
+    "updatedAt": "2025-09-29T03:00:03.578Z"
+  },
+  {
+    "id": "ce280a6c-3e3b-49ea-a220-d94f249d665e",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Data",
+    "type": "date",
+    "options": null,
+    "createdAt": "2025-09-29T03:00:03.591Z",
+    "updatedAt": "2025-09-29T03:00:03.591Z"
+  },
+  {
+    "id": "a8cb68f6-72b0-40f7-9ddc-97db9d1fcc85",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Checkbox",
+    "type": "checkbox",
+    "options": null,
+    "createdAt": "2025-09-29T03:00:03.605Z",
+    "updatedAt": "2025-09-29T03:00:03.605Z"
+  },
+  {
+    "id": "49bd64dd-a1e8-4dbb-a63f-09a5e7a7a33c",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Dropdown",
+    "type": "dropdown",
+    "options": [
+      "Opção 1",
+      "Opção 2",
+      "Opção 3"
+    ],
+    "createdAt": "2025-09-29T03:00:03.613Z",
+    "updatedAt": "2025-09-29T03:00:03.613Z"
+  },
+  {
+    "id": "001aad1c-154a-404c-87ae-dc50c1f8a75e",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo de Teste",
+    "type": "text",
+    "options": null,
+    "createdAt": "2025-09-29T03:00:35.632Z",
+    "updatedAt": "2025-09-29T03:00:35.632Z"
+  },
+  {
+    "id": "b523f24b-d66c-4042-bc3e-aeb39e1003fb",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Número",
+    "type": "number",
+    "options": null,
+    "createdAt": "2025-09-29T03:00:35.641Z",
+    "updatedAt": "2025-09-29T03:00:35.641Z"
+  },
+  {
+    "id": "dd733f9d-f0b8-4f25-ab58-79a93aa2692b",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Data",
+    "type": "date",
+    "options": null,
+    "createdAt": "2025-09-29T03:00:35.653Z",
+    "updatedAt": "2025-09-29T03:00:35.653Z"
+  },
+  {
+    "id": "ba415700-5f47-4964-bd22-a53ef51e932c",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Checkbox",
+    "type": "checkbox",
+    "options": null,
+    "createdAt": "2025-09-29T03:00:35.660Z",
+    "updatedAt": "2025-09-29T03:00:35.660Z"
+  },
+  {
+    "id": "2c5a848a-ea1a-4cc9-9d99-629581e98132",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Dropdown",
+    "type": "dropdown",
+    "options": [
+      "Opção 1",
+      "Opção 2",
+      "Opção 3"
+    ],
+    "createdAt": "2025-09-29T03:00:35.678Z",
+    "updatedAt": "2025-09-29T03:00:35.678Z"
+  },
+  {
+    "id": "57c7c36e-b911-4a2f-94c9-1d8c05fe49cc",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo de Teste",
+    "type": "text",
+    "options": null,
+    "createdAt": "2025-09-29T03:01:39.466Z",
+    "updatedAt": "2025-09-29T03:01:39.466Z"
+  },
+  {
+    "id": "f5978e09-80f8-423f-a3f4-3e11719ce548",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Número",
+    "type": "number",
+    "options": null,
+    "createdAt": "2025-09-29T03:01:39.496Z",
+    "updatedAt": "2025-09-29T03:01:39.496Z"
+  },
+  {
+    "id": "ffb9157d-989f-4a8e-aa85-e8c8ffcbab2e",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Data",
+    "type": "date",
+    "options": null,
+    "createdAt": "2025-09-29T03:01:39.523Z",
+    "updatedAt": "2025-09-29T03:01:39.523Z"
+  },
+  {
+    "id": "7cd6e4da-3329-44ae-9052-35feab6fd8fa",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Checkbox",
+    "type": "checkbox",
+    "options": null,
+    "createdAt": "2025-09-29T03:01:39.574Z",
+    "updatedAt": "2025-09-29T03:01:39.574Z"
+  },
+  {
+    "id": "b0b50cab-24d3-426a-b53d-4a34ef663029",
+    "boardId": "4bb6c172-1ad5-4296-8166-2d537116cc1e",
+    "name": "Campo Dropdown",
+    "type": "dropdown",
+    "options": [
+      "Opção 1",
+      "Opção 2",
+      "Opção 3"
+    ],
+    "createdAt": "2025-09-29T03:01:39.632Z",
+    "updatedAt": "2025-09-29T03:01:39.632Z"
+  }
+]
